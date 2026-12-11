@@ -1,14 +1,16 @@
 name: model-ggml-org-smolvlm-500m-instruct-gguf
+run-name: model-ggml-org-smolvlm-500m-instruct-gguf ${{ github.event.client_payload.kind }}
 on:
   repository_dispatch:
     types: [model-ggml-org-smolvlm-500m-instruct-gguf]
 permissions:
   contents: read
 concurrency:
-  group: lab-runner
+  group: lab-ggml-org-smolvlm-500m-instruct-gguf-${{ github.event.client_payload.kind }}
 jobs:
   run:
     uses: ./.github/workflows/run-model.yml
     with:
       model: "ggml-org/SmolVLM-500M-Instruct-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
     secrets: inherit
