@@ -14,7 +14,8 @@
    "load_s": 2.0,
    "tps": 48.6,
    "format_ok": true,
-   "verified_at": "2026-12-11T04:13:55+00:00"
+   "verified_at": "2026-12-11T04:13:55+00:00",
+   "kaggle": "ml-smolvlm-500m-instruct-94a81b"
   },
   {
    "id": "Qwen/Qwen3-0.6B-GGUF",
@@ -27,8 +28,40 @@
    "load_s": 2.0,
    "tps": 40.2,
    "format_ok": true,
-   "verified_at": "2026-12-11T04:14:03+00:00"
+   "verified_at": "2026-12-11T04:14:03+00:00",
+   "kaggle": "ml-qwen3-0-6b-ee16cd"
+  },
+  {
+   "id": "qvac/VisionPsy2-850M-GGUF",
+   "repo": "qvac/VisionPsy2-850M-GGUF",
+   "file": "VisionPsy2-850M-q4_k_m-imat.gguf",
+   "bytes": 463741120,
+   "sha256": "099b4eb34a15721bcc30f0213b8e46de86b2a7a4408b9d3c27cb1770233b4c46",
+   "mmproj": "mmproj-VisionPsy2-850M-q8.gguf",
+   "mmproj_bytes": 113564288,
+   "mmproj_sha256": "fb80f1cd24bc14b359cc19e5507bcd27b002b52bf82efe9e2810fed435cbc5d8",
+   "params": 752393024,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 63.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T04:23:28+00:00",
+   "kaggle": "ml-visionpsy2-850m-ee905b"
+  },
+  {
+   "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+   "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+   "file": "Nanbeige4.3-3B-Q4_K_M.gguf",
+   "bytes": 2793675360,
+   "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+   "params": 4169800704,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 8.8,
+   "format_ok": true,
+   "verified_at": "2026-12-11T04:24:00+00:00",
+   "kaggle": "ml-nanbeige4-3-3b-0c3196"
   }
  ],
- "updated_at": "2026-12-11T04:14:04+00:00"
+ "updated_at": "2026-12-11T04:24:01+00:00"
 }
