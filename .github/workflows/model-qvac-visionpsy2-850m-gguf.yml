@@ -1,14 +1,16 @@
 name: model-qvac-visionpsy2-850m-gguf
+run-name: model-qvac-visionpsy2-850m-gguf ${{ github.event.client_payload.kind }}
 on:
   repository_dispatch:
     types: [model-qvac-visionpsy2-850m-gguf]
 permissions:
   contents: read
 concurrency:
-  group: lab-runner
+  group: lab-qvac-visionpsy2-850m-gguf-${{ github.event.client_payload.kind }}
 jobs:
   run:
     uses: ./.github/workflows/run-model.yml
     with:
       model: "qvac/VisionPsy2-850M-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
     secrets: inherit
