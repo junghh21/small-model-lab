@@ -1,0 +1,16 @@
+name: model-nvidia-nvidia-nemotron-3-5-bolt-e2b-2gb
+run-name: model-nvidia-nvidia-nemotron-3-5-bolt-e2b-2gb ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-nvidia-nvidia-nemotron-3-5-bolt-e2b-2gb]
+permissions:
+  contents: read
+concurrency:
+  group: lab-nvidia-nvidia-nemotron-3-5-bolt-e2b-2gb-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
