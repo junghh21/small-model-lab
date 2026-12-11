@@ -1,0 +1,16 @@
+name: model-markldn-unlimited-svg-gguf
+run-name: model-markldn-unlimited-svg-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-markldn-unlimited-svg-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-markldn-unlimited-svg-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "markldn/Unlimited-SVG-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
