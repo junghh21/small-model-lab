@@ -1,0 +1,14 @@
+name: model-qwen-qwen3-0-6b-gguf
+on:
+  repository_dispatch:
+    types: [model-qwen-qwen3-0-6b-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-runner
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Qwen/Qwen3-0.6B-GGUF"
+    secrets: inherit
