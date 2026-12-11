@@ -1,0 +1,16 @@
+name: model-ornith-ai-ornith-1-5-9b-gguf
+run-name: model-ornith-ai-ornith-1-5-9b-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-ornith-ai-ornith-1-5-9b-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-ornith-ai-ornith-1-5-9b-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "ornith-ai/Ornith-1.5-9B-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
