@@ -5,6 +5,9 @@ on:
       model:
         required: true
         type: string
+      kind:
+        required: true
+        type: string
 permissions:
   contents: read
 jobs:
@@ -27,9 +30,10 @@ jobs:
         env:
           KAGGLE_JSON: ${{ secrets.KAGGLE_JSON }}
       - name: 에이전트 실행
-        run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}" --model "${MODEL}"
+        run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}" --model "${MODEL}" --lane "${KIND}:${MODEL}"
         env:
           MODEL: ${{ inputs.model }}
+          KIND: ${{ inputs.kind }}
           RELAY_URL: ${{ vars.RELAY_URL }}
           RUNNER_KEY: ${{ secrets.RUNNER_KEY }}
           CATALOG_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/data/catalog.json
