@@ -230,7 +230,63 @@
    "format_ok": true,
    "verified_at": "2026-12-11T06:47:16+00:00",
    "kaggle": "ml-nvidia-nemotron-3-5-bolt-e4b-4gb-c165db"
+  },
+  {
+   "id": "NoMusic/LSLM-1",
+   "repo": "NoMusic/LSLM-1",
+   "file": "lslm1-Q8_0.gguf",
+   "bytes": 269735040,
+   "sha256": "9cff2adfa4e32eb2941ff8cdf55ad2a46e73fb436c85e99f5ccf08079355476e",
+   "params": 253010944,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 72.3,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:18:07+00:00",
+   "kaggle": "ml-lslm-1-f98400"
+  },
+  {
+   "id": "webAI-Official/TwIL-8B",
+   "repo": "webAI-Official/TwIL-8B",
+   "file": "TwIL-8B-Q4_K_M-balanced.gguf",
+   "bytes": 5347917568,
+   "sha256": "17bda82d2608ca61b6aca48394f212349ef1515d0d9a2e6edee06619152faa0e",
+   "params": 8791592960,
+   "vlm": false,
+   "load_s": 8.1,
+   "tps": 5.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:19:40+00:00",
+   "kaggle": "ml-twil-8b-317d8d"
+  },
+  {
+   "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+   "repo": "ornith-ai/Ornith-1.5-9B-GGUF",
+   "file": "Ornith-1.5-9B-Q4_K_M.gguf",
+   "bytes": 5780090816,
+   "sha256": "70c112196e0b7023803c9762752e46d29e612a92c83f995bc3ba1ceb07e8fab6",
+   "params": 9197093888,
+   "vlm": false,
+   "load_s": 6.1,
+   "tps": 4.9,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:25:54+00:00",
+   "kaggle": "ml-ornith-1-5-9b-d59b28"
+  },
+  {
+   "id": "LiquidAI/LFM3-1.7B-GGUF",
+   "repo": "LiquidAI/LFM3-1.7B-GGUF",
+   "file": "LFM3-1.7B-Q4_K_M.gguf",
+   "bytes": 1099627808,
+   "sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+   "params": 1728801600,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 20.5,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:31:09+00:00",
+   "kaggle": "ml-lfm3-1-7b-484ca7"
   }
  ],
- "updated_at": "2026-12-11T06:49:53+00:00"
+ "updated_at": "2026-12-11T19:32:07+00:00"
 }
