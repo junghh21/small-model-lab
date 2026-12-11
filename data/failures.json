@@ -2,9 +2,5 @@
  "naver-ellm/HyperCLOVAX-SEED-Vision-Instruct-3B-GGUF": {
   "count": 1,
   "error": "to load multimodal model, '/home/runner/lab-models/naver-ellm__HyperCLOVAX-SEED-Vision-Instruct-3B-GGUF__mmproj-HyperCLOVAX-SEED-Vision-Instruct-3B-f16.gguf'\n0.02.976.926 I srv    operator(): operator(): cleaning up before exit...\n0.02.977.437 E srv  server_run_i: exiting due to model loading error\n"
- },
- "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF": {
-  "count": 1,
-  "error": "{'code': 500, 'message': 'The model produced output that does not match the expected peg-native format', 'type': 'server_error'}"
  }
 }

@@ -185,7 +185,66 @@
    "format_ok": true,
    "verified_at": "2026-12-11T06:35:46+00:00",
    "kaggle": "ml-exaone-deep-2-4b-9bf2fb"
+  },
+  {
+   "id": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
+   "repo": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
+   "file": "kanana-1.5-2.1b-instruct-2505-Q4_K_M.gguf",
+   "bytes": 1522796768,
+   "sha256": "63cff72b7e963ee34e2e26df0d95441f30c3a15bf53a17ef3e4c2e16dceb9f14",
+   "params": 2316824832,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 27.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:40:20+00:00",
+   "kaggle": "ml-kanana-1-5-2-1b-instruct-2505-a2b6d4"
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "file": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+   "bytes": 4094252352,
+   "sha256": "ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014",
+   "params": 4647450147,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 21.7,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:41:47+00:00",
+   "kaggle": "ml-nvidia-nemotron-3-5-bolt-e2b-2gb-f446de"
+  },
+  {
+   "id": "markldn/Unlimited-SVG-GGUF",
+   "repo": "markldn/Unlimited-SVG-GGUF",
+   "file": "Unlimited-SVG-Q8_0.gguf",
+   "bytes": 3125988384,
+   "sha256": "e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1",
+   "mmproj": "mmproj-Unlimited-SVG-F16.gguf",
+   "mmproj_bytes": 825245696,
+   "mmproj_sha256": "e227ad3627b131b3cf6b3a97d15135f30cacd45df3925b377bfbd15d1805f13a",
+   "params": 2934734080,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 42.7,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:44:06+00:00",
+   "kaggle": "ml-unlimited-svg-cda588"
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "file": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+   "bytes": 6180446624,
+   "sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+   "params": 7518069290,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 12.1,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:47:16+00:00",
+   "kaggle": "ml-nvidia-nemotron-3-5-bolt-e4b-4gb-c165db"
   }
  ],
- "updated_at": "2026-12-11T06:37:32+00:00"
+ "updated_at": "2026-12-11T06:49:53+00:00"
 }
