@@ -129,7 +129,63 @@
    "format_ok": true,
    "verified_at": "2026-12-11T05:40:49+00:00",
    "kaggle": "ml-qwen3-5-9b-ef4a2c"
+  },
+  {
+   "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-0.5B-GGUF",
+   "repo": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-0.5B-GGUF",
+   "file": "HyperCLOVAX-SEED-Text-Instruct-0.5B-Q4_K_M.gguf",
+   "bytes": 431882784,
+   "sha256": "bc6a93b452648e8e90b06dc04f81edbdce9703fa76bdf589a63cc8418699d44f",
+   "params": 679527424,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 26.5,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:31:46+00:00",
+   "kaggle": "ml-hyperclovax-seed-text-instruct-0-5b-556839"
+  },
+  {
+   "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
+   "repo": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
+   "file": "HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M.gguf",
+   "bytes": 1006572160,
+   "sha256": "6e0841f886f55411327d4659308f2408424f0ac55a2d32f60a49f470c71381a6",
+   "params": 1585547264,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 11.7,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:32:39+00:00",
+   "kaggle": "ml-hyperclovax-seed-text-instruct-1-5b-a63b97"
+  },
+  {
+   "id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
+   "repo": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
+   "file": "EXAONE-3.5-2.4B-Instruct-Q4_K_M.gguf",
+   "bytes": 1644918272,
+   "sha256": "1660a3794acc33437137faab5cb3fb2b2c4191d0a4ec991d4c31a7197cb2cdbf",
+   "params": 2667471400,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 9.9,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:34:15+00:00",
+   "kaggle": "ml-exaone-3-5-2-4b-instruct-5e2e2a"
+  },
+  {
+   "id": "LGAI-EXAONE/EXAONE-Deep-2.4B-GGUF",
+   "repo": "LGAI-EXAONE/EXAONE-Deep-2.4B-GGUF",
+   "file": "EXAONE-Deep-2.4B-Q4_K_M.gguf",
+   "bytes": 1644918400,
+   "sha256": "e70e6c1714d9fe005578c35f6eea1c5d70d2a72e2cf801c8b9b811beba034369",
+   "params": 2667471400,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 10.1,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:35:46+00:00",
+   "kaggle": "ml-exaone-deep-2-4b-9bf2fb"
   }
  ],
- "updated_at": "2026-12-11T05:43:33+00:00"
+ "updated_at": "2026-12-11T06:37:32+00:00"
 }
