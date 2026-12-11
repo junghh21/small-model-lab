@@ -1,0 +1,16 @@
+name: model-horongbul-kanana-1-5-2-1b-instruct-2505-gguf
+run-name: model-horongbul-kanana-1-5-2-1b-instruct-2505-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-horongbul-kanana-1-5-2-1b-instruct-2505-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-horongbul-kanana-1-5-2-1b-instruct-2505-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
