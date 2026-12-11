@@ -29,11 +29,36 @@ jobs:
         run: bash src/runner/kaggle-auth.sh
         env:
           KAGGLE_JSON: ${{ secrets.KAGGLE_JSON }}
+      - name: 모델 캐시 확인
+        id: key
+        run: python src/runner/fetch.py key "${MODEL}" >> "$GITHUB_OUTPUT"
+        env:
+          MODEL: ${{ inputs.model }}
+          CATALOG_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/data/catalog.json
+      - name: 모델 캐시 복원
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/lab-models
+          key: ${{ steps.key.outputs.key }}
+      - name: 모델 내려받기
+        run: python src/runner/fetch.py get "${MODEL}"
+        env:
+          MODEL: ${{ inputs.model }}
+          CATALOG_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/data/catalog.json
+      - name: 모델 캐시 저장
+        if: steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: ~/lab-models
+          key: ${{ steps.key.outputs.key }}
       - name: 에이전트 실행
         run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}" --model "${MODEL}" --lane "${KIND}:${MODEL}"
         env:
           MODEL: ${{ inputs.model }}
           KIND: ${{ inputs.kind }}
+          CACHE_HIT: ${{ steps.cache.outputs.cache-hit }}
           RELAY_URL: ${{ vars.RELAY_URL }}
           RUNNER_KEY: ${{ secrets.RUNNER_KEY }}
           CATALOG_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/data/catalog.json
