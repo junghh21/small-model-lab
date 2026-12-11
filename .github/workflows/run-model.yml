@@ -12,17 +12,22 @@ jobs:
     runs-on: ${{ vars.RUNS_ON || 'ubuntu-latest' }}
     timeout-minutes: 355
     steps:
-      - uses: actions/checkout@v4
+      - name: 소스 가져오기
+        uses: actions/checkout@v4
         with:
           repository: ${{ github.repository }}_src
           ssh-key: ${{ secrets.SRC_KEY }}
           path: src
-      - run: pip install -q -r src/runner/requirements.txt
-      - run: bash src/runner/install-llama.sh
-      - run: bash src/runner/kaggle-auth.sh
+      - name: 파이썬 패키지 설치
+        run: pip install -q -r src/runner/requirements.txt
+      - name: llama.cpp 설치
+        run: bash src/runner/install-llama.sh
+      - name: Kaggle 인증
+        run: bash src/runner/kaggle-auth.sh
         env:
           KAGGLE_JSON: ${{ secrets.KAGGLE_JSON }}
-      - run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}" --model "${MODEL}"
+      - name: 에이전트 실행
+        run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}" --model "${MODEL}"
         env:
           MODEL: ${{ inputs.model }}
           RELAY_URL: ${{ vars.RELAY_URL }}
