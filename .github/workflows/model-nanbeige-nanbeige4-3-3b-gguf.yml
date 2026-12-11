@@ -1,0 +1,14 @@
+name: model-nanbeige-nanbeige4-3-3b-gguf
+on:
+  repository_dispatch:
+    types: [model-nanbeige-nanbeige4-3-3b-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-runner
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Nanbeige/Nanbeige4.3-3B-GGUF"
+    secrets: inherit
