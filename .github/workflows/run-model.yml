@@ -1,15 +1,12 @@
-name: runner
+name: run-model
 on:
-  workflow_dispatch:
+  workflow_call:
     inputs:
-      idle_min:
-        default: "15"
-      life_min:
-        default: "300"
+      model:
+        required: true
+        type: string
 permissions:
   contents: read
-concurrency:
-  group: lab-runner
 jobs:
   agent:
     runs-on: ${{ vars.RUNS_ON || 'ubuntu-latest' }}
@@ -25,10 +22,11 @@ jobs:
       - run: bash src/runner/kaggle-auth.sh
         env:
           KAGGLE_JSON: ${{ secrets.KAGGLE_JSON }}
-      - run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}"
+      - run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}" --model "${MODEL}"
         env:
+          MODEL: ${{ inputs.model }}
           RELAY_URL: ${{ vars.RELAY_URL }}
           RUNNER_KEY: ${{ secrets.RUNNER_KEY }}
           CATALOG_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/data/catalog.json
-          IDLE_MIN: ${{ inputs.idle_min }}
-          LIFE_MIN: ${{ inputs.life_min }}
+          IDLE_MIN: ${{ vars.IDLE_MIN }}
+          LIFE_MIN: ${{ vars.LIFE_MIN }}

@@ -1,11 +1,7 @@
 name: discover
 on:
-  schedule:
-    - cron: "17 19 * * *"
-  workflow_dispatch:
-    inputs:
-      limit:
-        default: "4"
+  repository_dispatch:
+    types: [discover]
 permissions:
   contents: write
 concurrency:
@@ -28,7 +24,12 @@ jobs:
           KAGGLE_JSON: ${{ secrets.KAGGLE_JSON }}
       - run: python src/runner/discover.py "${LIMIT}"
         env:
-          LIMIT: ${{ inputs.limit }}
+          LIMIT: ${{ github.event.client_payload.limit }}
           LAB_DATA: ${{ github.workspace }}/data
       - if: always()
         run: bash src/runner/commit-data.sh "catalog update"
+      - run: |
+          curl -fsS -X POST -H "Authorization: Bearer ${RUNNER_KEY}" -H "User-Agent: small-model-lab" "${RELAY_URL}/api/sync-workflows"
+        env:
+          RELAY_URL: ${{ vars.RELAY_URL }}
+          RUNNER_KEY: ${{ secrets.RUNNER_KEY }}
