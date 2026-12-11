@@ -1,0 +1,14 @@
+name: model-ggml-org-smolvlm-500m-instruct-gguf
+on:
+  repository_dispatch:
+    types: [model-ggml-org-smolvlm-500m-instruct-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-runner
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "ggml-org/SmolVLM-500M-Instruct-GGUF"
+    secrets: inherit
