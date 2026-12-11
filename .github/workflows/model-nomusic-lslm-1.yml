@@ -1,0 +1,16 @@
+name: model-nomusic-lslm-1
+run-name: model-nomusic-lslm-1 ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-nomusic-lslm-1]
+permissions:
+  contents: read
+concurrency:
+  group: lab-nomusic-lslm-1-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "NoMusic/LSLM-1"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
