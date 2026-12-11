@@ -173,20 +173,6 @@
    "kaggle": "ml-exaone-3-5-2-4b-instruct-5e2e2a"
   },
   {
-   "id": "LGAI-EXAONE/EXAONE-Deep-2.4B-GGUF",
-   "repo": "LGAI-EXAONE/EXAONE-Deep-2.4B-GGUF",
-   "file": "EXAONE-Deep-2.4B-Q4_K_M.gguf",
-   "bytes": 1644918400,
-   "sha256": "e70e6c1714d9fe005578c35f6eea1c5d70d2a72e2cf801c8b9b811beba034369",
-   "params": 2667471400,
-   "vlm": false,
-   "load_s": 4.0,
-   "tps": 10.1,
-   "format_ok": true,
-   "verified_at": "2026-12-11T06:35:46+00:00",
-   "kaggle": "ml-exaone-deep-2-4b-9bf2fb"
-  },
-  {
    "id": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
    "repo": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
    "file": "kanana-1.5-2.1b-instruct-2505-Q4_K_M.gguf",
