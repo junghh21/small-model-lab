@@ -23,6 +23,24 @@ jobs:
           path: src
       - name: 파이썬 패키지 설치
         run: pip install -q -r src/runner/requirements.txt
+      - name: 브라우저 캐시 복원
+        id: browser
+        if: inputs.kind == 's'
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-1.61.0-${{ runner.os }}
+      - name: 브라우저 설치
+        if: inputs.kind == 's' && steps.browser.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: python -m playwright install chromium
+      - name: 브라우저 캐시 저장
+        if: inputs.kind == 's' && steps.browser.outputs.cache-hit != 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-1.61.0-${{ runner.os }}
       - name: llama.cpp 설치
         run: bash src/runner/install-llama.sh
       - name: Kaggle 인증
