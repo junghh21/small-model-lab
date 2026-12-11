@@ -1,0 +1,34 @@
+name: runner
+on:
+  workflow_dispatch:
+    inputs:
+      idle_min:
+        default: "15"
+      life_min:
+        default: "300"
+permissions:
+  contents: read
+concurrency:
+  group: lab-runner
+jobs:
+  agent:
+    runs-on: ${{ vars.RUNS_ON || 'ubuntu-latest' }}
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}_src
+          ssh-key: ${{ secrets.SRC_KEY }}
+          path: src
+      - run: pip install -q -r src/runner/requirements.txt
+      - run: bash src/runner/install-llama.sh
+      - run: bash src/runner/kaggle-auth.sh
+        env:
+          KAGGLE_JSON: ${{ secrets.KAGGLE_JSON }}
+      - run: python src/runner/agent.py --kind actions --host "actions-${GITHUB_RUN_ID}"
+        env:
+          RELAY_URL: ${{ vars.RELAY_URL }}
+          RUNNER_KEY: ${{ secrets.RUNNER_KEY }}
+          CATALOG_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/data/catalog.json
+          IDLE_MIN: ${{ inputs.idle_min }}
+          LIFE_MIN: ${{ inputs.life_min }}
