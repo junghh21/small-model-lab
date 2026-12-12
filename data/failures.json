@@ -8,15 +8,31 @@
   "error": "removed by owner"
  },
  "freakyskittle/Cyber-Frost-35B-GGUF": {
-  "count": 1,
-  "error": "  load_model: failed to create_context with model '/home/runner/lab-models/freakyskittle__Cyber-Frost-35B-GGUF__DFlash2__Cyber-Frost-35B-DFlash2-Q4_K_M.gguf'\n0.00.708.670 I srv    operator(): operator(): cleaning up before exit...\n0.00.709.043 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": "  load_model: failed to create_context with model '/home/runner/lab-models/freakyskittle__Cyber-Frost-35B-GGUF__DFlash2__Cyber-Frost-35B-DFlash2-Q4_K_M.gguf'\n0.00.547.462 I srv    operator(): operator(): cleaning up before exit...\n0.00.547.775 E srv  server_run_i: exiting due to model loading error\n"
  },
  "Xylolabs/Unlimited-SVG-GGUF": {
-  "count": 1,
-  "error": "vg\n\n0.01.883.836 E srv    load_model: failed to load multimodal model, '/home/runner/lab-models/Xylolabs__Unlimited-SVG-GGUF__mmproj-Unlimited-SVG-Q8_0.gguf'\n0.01.883.855 I srv    operator(): operator(): cleaning up before exit...\n0.01.884.271 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": "vg\n\n0.01.243.923 E srv    load_model: failed to load multimodal model, '/home/runner/lab-models/Xylolabs__Unlimited-SVG-GGUF__mmproj-Unlimited-SVG-Q8_0.gguf'\n0.01.243.947 I srv    operator(): operator(): cleaning up before exit...\n0.01.244.266 E srv  server_run_i: exiting due to model loading error\n"
  },
  "prism-ml/Ternary-Bonsai-2-9B-gguf": {
+  "count": 2,
+  "error": " E srv    load_model: failed to create_context with model '/home/runner/lab-models/prism-ml__Ternary-Bonsai-2-9B-gguf__Ternary-Bonsai-2-9B-DFlash2-Q8_0.gguf'\n0.00.764.905 I srv    operator(): operator(): cleaning up before exit...\n0.00.765.220 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "unsloth/gemma-4-12b-it-GGUF": {
   "count": 1,
-  "error": " E srv    load_model: failed to create_context with model '/home/runner/lab-models/prism-ml__Ternary-Bonsai-2-9B-gguf__Ternary-Bonsai-2-9B-DFlash2-Q8_0.gguf'\n0.00.606.911 I srv    operator(): operator(): cleaning up before exit...\n0.00.607.276 E srv  server_run_i: exiting due to model loading error\n"
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "qvac/VisionPsy2-490M-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "unsloth/gemma-4-E4B-it-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "Qwen/Qwen3-VL-8B-Instruct-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
  }
 }
