@@ -306,7 +306,8 @@
    "ssd": true,
    "vlm": true,
    "params": 35000000000,
-   "verified_at": null
+   "verified_at": null,
+   "gpu": true
   }
  ],
  "updated_at": "2026-12-11T19:32:07+00:00"
