@@ -329,6 +329,20 @@
       "vlm": true,
       "params": 35000000000,
       "verified_at": null
+    },
+    {
+      "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+      "repo": "unsloth/gemma-4-26B-A4B-it-GGUF",
+      "file": "gemma-4-26B-A4B-it-UD-IQ3_XXS.gguf",
+      "bytes": 11416548832,
+      "sha256": "3b7aec683e176e1d957d007e0fb590611d82aec4db358d99b7f9714b6bc7bfc2",
+      "mmproj": "mmproj-F16.gguf",
+      "mmproj_bytes": 1193058784,
+      "mmproj_sha256": "418a6d8723067cd712235facbbc5cba6c8fbbd413fc1292d2aace5a027d5a42f",
+      "big": true,
+      "vlm": true,
+      "params": 26000000000,
+      "verified_at": null
     }
   ],
   "updated_at": "2026-12-11T19:32:07+00:00"
