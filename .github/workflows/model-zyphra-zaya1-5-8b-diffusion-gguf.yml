@@ -1,0 +1,16 @@
+name: model-zyphra-zaya1-5-8b-diffusion-gguf
+run-name: model-zyphra-zaya1-5-8b-diffusion-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-zyphra-zaya1-5-8b-diffusion-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-zyphra-zaya1-5-8b-diffusion-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Zyphra/ZAYA1.5-8B-Diffusion-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
