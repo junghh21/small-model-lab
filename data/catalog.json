@@ -422,7 +422,63 @@
    "format_ok": true,
    "verified_at": "2026-12-12T19:27:59+00:00",
    "kaggle": "ml-gemma-4-12b-agentic-fable5-composer2-5-38846b"
+  },
+  {
+   "id": "Mincofficial/Minico-M2-1.7B-GGUF",
+   "repo": "Mincofficial/Minico-M2-1.7B-GGUF",
+   "file": "Minico-M2-1.7B-Q4_K_M.gguf",
+   "bytes": 1099628576,
+   "sha256": "af08c459099d2cd27863e2f4596967e513a4142d95341e44329b300513a37546",
+   "params": 1728801600,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 13.7,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:20:49+00:00",
+   "kaggle": "ml-minico-m2-1-7b-5920be"
+  },
+  {
+   "id": "jialinyyzz/humanizer",
+   "repo": "jialinyyzz/humanizer",
+   "file": "humanizer-12b-Q4_K_M.gguf",
+   "bytes": 7625160864,
+   "sha256": "2229574dec5178629575ee4a153dfee7d9e924ab997d0ad9d2ac622b67e44834",
+   "params": 11907350576,
+   "vlm": false,
+   "load_s": 10.0,
+   "tps": 2.0,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:24:21+00:00",
+   "kaggle": "ml-humanizer-b67f7a"
+  },
+  {
+   "id": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+   "repo": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+   "file": "Qwen3.5-4B-GLB-3D-Coder-Q4_K_M.gguf",
+   "bytes": 2708804128,
+   "sha256": "3907128f3d98bbe33a38b554766aa79be5d989793836824293f713f57f34bc22",
+   "params": 4205751296,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 5.4,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:31:41+00:00",
+   "kaggle": "ml-qwen3-5-4b-glb-3d-coder-57190f"
+  },
+  {
+   "id": "Qwen/Qwen3-8B-GGUF",
+   "repo": "Qwen/Qwen3-8B-GGUF",
+   "file": "Qwen3-8B-Q4_K_M.gguf",
+   "bytes": 5027783488,
+   "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+   "params": 8190735360,
+   "vlm": false,
+   "load_s": 8.1,
+   "tps": 3.4,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:35:20+00:00",
+   "kaggle": "ml-qwen3-8b-ffef61"
   }
  ],
- "updated_at": "2026-12-12T19:31:24+00:00"
+ "updated_at": "2026-12-13T19:38:56+00:00"
 }

@@ -20,11 +20,11 @@
   "error": " E srv    load_model: failed to create_context with model '/home/runner/lab-models/prism-ml__Ternary-Bonsai-2-9B-gguf__Ternary-Bonsai-2-9B-DFlash2-Q8_0.gguf'\n0.00.764.905 I srv    operator(): operator(): cleaning up before exit...\n0.00.765.220 E srv  server_run_i: exiting due to model loading error\n"
  },
  "unsloth/gemma-4-12b-it-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "qvac/VisionPsy2-490M-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "unsloth/gemma-4-E4B-it-GGUF": {
@@ -32,6 +32,34 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "Qwen/Qwen3-VL-8B-Instruct-GGUF": {
+  "count": 2,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "Aleph-Alpha/Bienenelfe-Mini-GGUF": {
+  "count": 1,
+  "error": "Q4_K_M.gguf'\n0.00.471.754 E srv    load_model: failed to load model, '/home/runner/lab-models/Aleph-Alpha__Bienenelfe-Mini-GGUF__Bienenelfe-Mini-Q4_K_M.gguf'\n0.00.471.776 I srv    operator(): operator(): cleaning up before exit...\n0.00.472.148 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "Nanbeige/Nanbeige4.3-3B-Dflash2-GGUF": {
+  "count": 1,
+  "error": " E srv    load_model: failed to create_context with model '/home/runner/lab-models/Nanbeige__Nanbeige4.3-3B-Dflash2-GGUF__Nanbeige4.3-3B-Dflash2-Q4_K_M.gguf'\n0.00.754.729 I srv    operator(): operator(): cleaning up before exit...\n0.00.755.159 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF": {
+  "count": 1,
+  "error": "odel: failed to create_context with model '/home/runner/lab-models/unsloth__NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF__dflash-NVIDIA-Nemotron-3.5-Bolt-E4B-Q8_0.gguf'\n0.00.881.730 I srv    operator(): operator(): cleaning up before exit...\n0.00.882.062 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "turintech/gemma-4-E4B-it-Artemis-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "turintech/Qwen3.5-4B-Artemis-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "turintech/Qwen3.5-9B-Artemis-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF": {
   "count": 1,
   "error": "module 'bench' has no attribute 'shapes'"
  }
