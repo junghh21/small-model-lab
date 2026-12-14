@@ -28,7 +28,7 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "unsloth/gemma-4-E4B-it-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "Qwen/Qwen3-VL-8B-Instruct-GGUF": {
@@ -36,30 +36,54 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "Aleph-Alpha/Bienenelfe-Mini-GGUF": {
-  "count": 1,
-  "error": "Q4_K_M.gguf'\n0.00.471.754 E srv    load_model: failed to load model, '/home/runner/lab-models/Aleph-Alpha__Bienenelfe-Mini-GGUF__Bienenelfe-Mini-Q4_K_M.gguf'\n0.00.471.776 I srv    operator(): operator(): cleaning up before exit...\n0.00.472.148 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": "Q4_K_M.gguf'\n0.00.057.270 E srv    load_model: failed to load model, '/home/runner/lab-models/Aleph-Alpha__Bienenelfe-Mini-GGUF__Bienenelfe-Mini-Q4_K_M.gguf'\n0.00.057.289 I srv    operator(): operator(): cleaning up before exit...\n0.00.057.535 E srv  server_run_i: exiting due to model loading error\n"
  },
  "Nanbeige/Nanbeige4.3-3B-Dflash2-GGUF": {
-  "count": 1,
-  "error": " E srv    load_model: failed to create_context with model '/home/runner/lab-models/Nanbeige__Nanbeige4.3-3B-Dflash2-GGUF__Nanbeige4.3-3B-Dflash2-Q4_K_M.gguf'\n0.00.754.729 I srv    operator(): operator(): cleaning up before exit...\n0.00.755.159 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": " E srv    load_model: failed to create_context with model '/home/runner/lab-models/Nanbeige__Nanbeige4.3-3B-Dflash2-GGUF__Nanbeige4.3-3B-Dflash2-Q4_K_M.gguf'\n0.00.420.658 I srv    operator(): operator(): cleaning up before exit...\n0.00.420.939 E srv  server_run_i: exiting due to model loading error\n"
  },
  "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF": {
-  "count": 1,
-  "error": "odel: failed to create_context with model '/home/runner/lab-models/unsloth__NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF__dflash-NVIDIA-Nemotron-3.5-Bolt-E4B-Q8_0.gguf'\n0.00.881.730 I srv    operator(): operator(): cleaning up before exit...\n0.00.882.062 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": "odel: failed to create_context with model '/home/runner/lab-models/unsloth__NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF__dflash-NVIDIA-Nemotron-3.5-Bolt-E4B-Q8_0.gguf'\n0.00.911.242 I srv    operator(): operator(): cleaning up before exit...\n0.00.911.533 E srv  server_run_i: exiting due to model loading error\n"
  },
  "turintech/gemma-4-E4B-it-Artemis-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "turintech/Qwen3.5-4B-Artemis-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "turintech/Qwen3.5-9B-Artemis-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF": {
+  "count": 2,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "turintech/Qwen3.5-2B-Artemis-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "peasantsmith/GLM-5.3-Flash-Maya-GGUF": {
+  "count": 1,
+  "error": "10.320 E srv    load_model: failed to load model, '/home/runner/lab-models/peasantsmith__GLM-5.3-Flash-Maya-GGUF__DFlash2__GLM-5.3-Flash-DFlash2-Q4_K_M.gguf'\n0.00.010.327 I srv    operator(): operator(): cleaning up before exit...\n0.00.010.537 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "unsloth/gemma-4-E2B-it-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "turintech/Qwen3.5-0.8B-Artemis-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "vaultpls/LFM3-1.7B-Looped": {
+  "count": 1,
+  "error": "866 E srv    load_model: failed to create_context with model '/home/runner/lab-models/vaultpls__LFM3-1.7B-Looped__gguf__LFM3-1.7B-DSpark-loop-taps-Q8_0.gguf'\n0.00.281.874 I srv    operator(): operator(): cleaning up before exit...\n0.00.282.176 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "Qwen/Qwen3-VL-4B-Instruct-GGUF": {
   "count": 1,
   "error": "module 'bench' has no attribute 'shapes'"
  }
