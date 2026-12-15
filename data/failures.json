@@ -64,19 +64,19 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "turintech/Qwen3.5-2B-Artemis-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "peasantsmith/GLM-5.3-Flash-Maya-GGUF": {
-  "count": 1,
-  "error": "10.320 E srv    load_model: failed to load model, '/home/runner/lab-models/peasantsmith__GLM-5.3-Flash-Maya-GGUF__DFlash2__GLM-5.3-Flash-DFlash2-Q4_K_M.gguf'\n0.00.010.327 I srv    operator(): operator(): cleaning up before exit...\n0.00.010.537 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": "12.638 E srv    load_model: failed to load model, '/home/runner/lab-models/peasantsmith__GLM-5.3-Flash-Maya-GGUF__DFlash2__GLM-5.3-Flash-DFlash2-Q4_K_M.gguf'\n0.00.012.647 I srv    operator(): operator(): cleaning up before exit...\n0.00.012.891 E srv  server_run_i: exiting due to model loading error\n"
  },
  "unsloth/gemma-4-E2B-it-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "turintech/Qwen3.5-0.8B-Artemis-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "vaultpls/LFM3-1.7B-Looped": {
@@ -84,7 +84,19 @@
   "error": "866 E srv    load_model: failed to create_context with model '/home/runner/lab-models/vaultpls__LFM3-1.7B-Looped__gguf__LFM3-1.7B-DSpark-loop-taps-Q8_0.gguf'\n0.00.281.874 I srv    operator(): operator(): cleaning up before exit...\n0.00.282.176 E srv  server_run_i: exiting due to model loading error\n"
  },
  "Qwen/Qwen3-VL-4B-Instruct-GGUF": {
+  "count": 2,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "Qwen/Qwen3-VL-2B-Instruct-GGUF": {
   "count": 1,
   "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "ggml-org/Qwen3.5-4B-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "aj9o9/Nanbeige4.3-3B-Dflash2-GGUF": {
+  "count": 1,
+  "error": "617 E srv    load_model: failed to create_context with model '/home/runner/lab-models/aj9o9__Nanbeige4.3-3B-Dflash2-GGUF__Nanbeige4.3-3B-Dflash2-Q4_K_M.gguf'\n0.00.663.626 I srv    operator(): operator(): cleaning up before exit...\n0.00.664.007 E srv  server_run_i: exiting due to model loading error\n"
  }
 }
