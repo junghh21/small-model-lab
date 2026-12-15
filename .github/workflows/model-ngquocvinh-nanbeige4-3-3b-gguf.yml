@@ -1,0 +1,16 @@
+name: model-ngquocvinh-nanbeige4-3-3b-gguf
+run-name: model-ngquocvinh-nanbeige4-3-3b-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-ngquocvinh-nanbeige4-3-3b-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-ngquocvinh-nanbeige4-3-3b-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "ngquocvinh/Nanbeige4.3-3B-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
