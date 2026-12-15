@@ -1,0 +1,16 @@
+name: model-qwen-qwen2-5-coder-1-5b-instruct-gguf
+run-name: model-qwen-qwen2-5-coder-1-5b-instruct-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-qwen-qwen2-5-coder-1-5b-instruct-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-qwen-qwen2-5-coder-1-5b-instruct-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
