@@ -438,7 +438,8 @@
    "tps": 13.7,
    "format_ok": true,
    "verified_at": "2026-12-13T19:20:49+00:00",
-   "kaggle": "ml-minico-m2-1-7b-5920be"
+   "kaggle": "ml-minico-m2-1-7b-5920be",
+   "only": "summary"
   },
   {
    "id": "jialinyyzz/humanizer",
