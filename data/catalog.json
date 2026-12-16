@@ -94,7 +94,8 @@
    "tps": 12.3,
    "format_ok": true,
    "verified_at": "2026-12-11T05:35:58+00:00",
-   "kaggle": "ml-qwen3-5-2b-b43cef"
+   "kaggle": "ml-qwen3-5-2b-b43cef",
+   "only": "summary"
   },
   {
    "id": "unsloth/Qwen3.5-4B-GGUF",
@@ -156,7 +157,8 @@
    "tps": 11.7,
    "format_ok": true,
    "verified_at": "2026-12-11T06:32:39+00:00",
-   "kaggle": "ml-hyperclovax-seed-text-instruct-1-5b-a63b97"
+   "kaggle": "ml-hyperclovax-seed-text-instruct-1-5b-a63b97",
+   "only": "summary"
   },
   {
    "id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
@@ -170,7 +172,8 @@
    "tps": 9.9,
    "format_ok": true,
    "verified_at": "2026-12-11T06:34:15+00:00",
-   "kaggle": "ml-exaone-3-5-2-4b-instruct-5e2e2a"
+   "kaggle": "ml-exaone-3-5-2-4b-instruct-5e2e2a",
+   "only": "summary"
   },
   {
    "id": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
@@ -184,7 +187,8 @@
    "tps": 27.0,
    "format_ok": true,
    "verified_at": "2026-12-11T06:40:20+00:00",
-   "kaggle": "ml-kanana-1-5-2-1b-instruct-2505-a2b6d4"
+   "kaggle": "ml-kanana-1-5-2-1b-instruct-2505-a2b6d4",
+   "only": "summary"
   },
   {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
@@ -288,7 +292,8 @@
    "tps": 20.5,
    "format_ok": true,
    "verified_at": "2026-12-11T19:31:09+00:00",
-   "kaggle": "ml-lfm3-1-7b-484ca7"
+   "kaggle": "ml-lfm3-1-7b-484ca7",
+   "only": "summary"
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
@@ -382,7 +387,8 @@
    "tps": 25.1,
    "format_ok": true,
    "verified_at": "2026-12-12T19:18:59+00:00",
-   "kaggle": "ml-minicpm5-2b-bd04d3"
+   "kaggle": "ml-minicpm5-2b-bd04d3",
+   "only": "summary"
   },
   {
    "id": "XHToken/Spark-X2.6-4B-GGUF",
@@ -438,7 +444,8 @@
    "tps": 13.7,
    "format_ok": true,
    "verified_at": "2026-12-13T19:20:49+00:00",
-   "kaggle": "ml-minico-m2-1-7b-5920be"
+   "kaggle": "ml-minico-m2-1-7b-5920be",
+   "only": "summary"
   },
   {
    "id": "jialinyyzz/humanizer",
@@ -497,7 +504,8 @@
    "tps": 36.2,
    "format_ok": true,
    "verified_at": "2026-12-14T19:40:50+00:00",
-   "kaggle": "ml-qwen2-5-1-5b-instruct-ab7243"
+   "kaggle": "ml-qwen2-5-1-5b-instruct-ab7243",
+   "only": "summary"
   },
   {
    "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
@@ -525,7 +533,8 @@
    "tps": 26.4,
    "format_ok": true,
    "verified_at": "2026-12-15T19:20:34+00:00",
-   "kaggle": "ml-qwen2-5-coder-1-5b-instruct-85f8d9"
+   "kaggle": "ml-qwen2-5-coder-1-5b-instruct-85f8d9",
+   "only": "summary"
   },
   {
    "id": "Qwen/Qwen3-4B-GGUF",
