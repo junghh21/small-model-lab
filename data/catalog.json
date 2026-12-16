@@ -218,7 +218,8 @@
    "kaggle": "ml-unlimited-svg-cda588",
    "special": [
     "svg"
-   ]
+   ],
+   "only": "special"
   },
   {
    "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
@@ -469,7 +470,8 @@
    "kaggle": "ml-qwen3-5-4b-glb-3d-coder-57190f",
    "special": [
     "3d"
-   ]
+   ],
+   "only": "special"
   },
   {
    "id": "Qwen/Qwen3-8B-GGUF",
@@ -511,7 +513,8 @@
    "tps": 9.1,
    "format_ok": true,
    "verified_at": "2026-12-14T19:46:02+00:00",
-   "kaggle": "ml-qwen2-5-coder-7b-instruct-fd6a4f"
+   "kaggle": "ml-qwen2-5-coder-7b-instruct-fd6a4f",
+   "only": "special"
   },
   {
    "id": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
@@ -525,7 +528,8 @@
    "tps": 26.4,
    "format_ok": true,
    "verified_at": "2026-12-15T19:20:34+00:00",
-   "kaggle": "ml-qwen2-5-coder-1-5b-instruct-85f8d9"
+   "kaggle": "ml-qwen2-5-coder-1-5b-instruct-85f8d9",
+   "only": "special"
   },
   {
    "id": "Qwen/Qwen3-4B-GGUF",
@@ -688,9 +692,12 @@
    "vlm": true,
    "params": 4205751296,
    "special": [
-    "3d"
+    "3d",
+    "svg",
+    "ui"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "only": "special"
   },
   {
    "id": "yuvit-batra/qwen2.5-coder-7b-cadquery-gguf",
@@ -703,7 +710,8 @@
    "special": [
     "cad"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "only": "special"
   },
   {
    "id": "leejet/FLUX.1-dev-gguf",
