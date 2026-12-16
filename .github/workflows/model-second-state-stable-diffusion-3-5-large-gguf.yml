@@ -1,0 +1,16 @@
+name: model-second-state-stable-diffusion-3-5-large-gguf
+run-name: model-second-state-stable-diffusion-3-5-large-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-second-state-stable-diffusion-3-5-large-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-second-state-stable-diffusion-3-5-large-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "second-state/stable-diffusion-3.5-large-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
