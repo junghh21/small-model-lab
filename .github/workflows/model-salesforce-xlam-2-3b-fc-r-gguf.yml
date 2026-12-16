@@ -1,0 +1,16 @@
+name: model-salesforce-xlam-2-3b-fc-r-gguf
+run-name: model-salesforce-xlam-2-3b-fc-r-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-salesforce-xlam-2-3b-fc-r-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-salesforce-xlam-2-3b-fc-r-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Salesforce/xLAM-2-3b-fc-r-gguf"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
