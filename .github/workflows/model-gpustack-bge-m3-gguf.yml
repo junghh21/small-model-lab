@@ -1,0 +1,16 @@
+name: model-gpustack-bge-m3-gguf
+run-name: model-gpustack-bge-m3-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-gpustack-bge-m3-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-gpustack-bge-m3-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "gpustack/bge-m3-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
