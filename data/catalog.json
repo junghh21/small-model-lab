@@ -619,7 +619,8 @@
    "special": [
     "tool"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "only": "special"
   },
   {
    "id": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
