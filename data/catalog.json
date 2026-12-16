@@ -704,6 +704,169 @@
         "cad"
       ],
       "verified_at": null
+    },
+    {
+      "id": "leejet/FLUX.1-dev-gguf",
+      "repo": "leejet/FLUX.1-dev-gguf",
+      "file": "flux1-dev-q8_0.gguf",
+      "bytes": 12842640544,
+      "sha256": "f1a060bfcd0b5f57dbb0026ae123dc7ac3651972a9c3283e0e40026fb5fa6952",
+      "params": 12000000000,
+      "vlm": false,
+      "gpu": true,
+      "venue": "colab",
+      "big": true,
+      "image": {
+        "flag": "--diffusion-model",
+        "parts": [
+          {
+            "repo": "Comfy-Org/Lumina_Image_2.0_Repackaged",
+            "file": "split_files/vae/ae.safetensors",
+            "bytes": 335304388,
+            "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+            "flag": "--vae"
+          },
+          {
+            "repo": "comfyanonymous/flux_text_encoders",
+            "file": "clip_l.safetensors",
+            "bytes": 246144152,
+            "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+            "flag": "--clip_l"
+          },
+          {
+            "repo": "comfyanonymous/flux_text_encoders",
+            "file": "t5xxl_fp8_e4m3fn.safetensors",
+            "bytes": 4893934904,
+            "sha256": "7d330da4816157540d6bb7838bf63a0f02f573fc48ca4d8de34bb0cbfd514f09",
+            "flag": "--t5xxl"
+          }
+        ],
+        "args": [
+          "--cfg-scale",
+          "1.0",
+          "--sampling-method",
+          "euler",
+          "--steps",
+          "20"
+        ]
+      },
+      "verified_at": null
+    },
+    {
+      "id": "unsloth/flux-3-image-klein-GGUF",
+      "repo": "unsloth/flux-3-image-klein-GGUF",
+      "file": "flux-3-image-klein-Q8_0.gguf",
+      "bytes": 6092755872,
+      "sha256": "af562de40a975439a0f55340221bf48c951e2fc5ad0e11df0bdd73c8091eefcf",
+      "params": 5600000000,
+      "vlm": false,
+      "gpu": true,
+      "venue": "colab",
+      "big": true,
+      "image": {
+        "flag": "--diffusion-model",
+        "parts": [
+          {
+            "repo": "Comfy-Org/flux2-dev",
+            "file": "split_files/vae/flux2-vae.safetensors",
+            "bytes": 336213556,
+            "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
+            "flag": "--vae"
+          },
+          {
+            "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+            "file": "Qwen3VL-4B-Instruct-Q8_0.gguf",
+            "bytes": 4280406144,
+            "sha256": "054721f478bc5fa6beffb7f38eae575d45298f88cbb8d2f83ef675a727863eb1",
+            "flag": "--llm"
+          }
+        ],
+        "args": [
+          "--cfg-scale",
+          "1.0",
+          "--steps",
+          "16"
+        ]
+      },
+      "verified_at": null
+    },
+    {
+      "id": "second-state/stable-diffusion-3.5-large-GGUF",
+      "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+      "file": "sd3.5_large-Q8_0.gguf",
+      "bytes": 9114470368,
+      "sha256": "36a92671997f657f812fc651706886e46e444c0b8c16d505364b087671240526",
+      "params": 8100000000,
+      "vlm": false,
+      "gpu": true,
+      "venue": "colab",
+      "big": true,
+      "image": {
+        "flag": "--model",
+        "parts": [
+          {
+            "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+            "file": "clip_l.safetensors",
+            "bytes": 246144152,
+            "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+            "flag": "--clip_l"
+          },
+          {
+            "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+            "file": "clip_g.safetensors",
+            "bytes": 1389382176,
+            "sha256": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4",
+            "flag": "--clip_g"
+          },
+          {
+            "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+            "file": "t5xxl-Q8_0.gguf",
+            "bytes": 5199794784,
+            "sha256": "fc07757bf7ad40eaf612acc7ed0c0a7ab71189979e0b8b4d14601017baca22de",
+            "flag": "--t5xxl"
+          }
+        ],
+        "args": [
+          "--cfg-scale",
+          "4.5",
+          "--sampling-method",
+          "euler",
+          "--steps",
+          "28"
+        ]
+      },
+      "verified_at": null
+    },
+    {
+      "id": "stabilityai/stable-diffusion-xl-base-1.0",
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "file": "sd_xl_base_1.0.safetensors",
+      "bytes": 6938078334,
+      "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b",
+      "params": 3500000000,
+      "vlm": false,
+      "gpu": true,
+      "venue": "colab",
+      "big": true,
+      "image": {
+        "flag": "--model",
+        "parts": [
+          {
+            "repo": "madebyollin/sdxl-vae-fp16-fix",
+            "file": "sdxl_vae.safetensors",
+            "bytes": 334641162,
+            "sha256": "235745af8d86bf4a4c1b5b4f529868b37019a10f7c0b2e79ad0abca3a22bc6e1",
+            "flag": "--vae"
+          }
+        ],
+        "args": [
+          "--cfg-scale",
+          "6.0",
+          "--steps",
+          "30"
+        ]
+      },
+      "verified_at": null
     }
   ],
   "updated_at": "2026-12-15T19:31:38+00:00"
