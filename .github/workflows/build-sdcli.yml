@@ -1,0 +1,42 @@
+name: build-sdcli
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+        default: master-1248-c48ce01
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: nvidia/cuda:12.4.1-devel-ubuntu22.04
+    timeout-minutes: 120
+    steps:
+      - run: apt-get update && apt-get install -y git cmake
+      - env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          git clone --depth 1 --branch "$TAG" --recursive --shallow-submodules https://github.com/leejet/stable-diffusion.cpp /tmp/sd
+          cmake -S /tmp/sd -B /tmp/sd/build -DCMAKE_BUILD_TYPE=Release -DSD_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75 -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON
+          cmake --build /tmp/sd/build --config Release --target sd-cli -j "$(nproc)"
+          ldd /tmp/sd/build/bin/sd-cli
+          strip /tmp/sd/build/bin/sd-cli
+          cd /tmp/sd/build/bin && tar -czf /tmp/sd-cli-cuda-t4.tar.gz sd-cli $(ls *.so* 2>/dev/null)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sdcli
+          path: /tmp/sd-cli-cuda-t4.tar.gz
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: sdcli
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          gh release view "sdcli-$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "sdcli-$TAG" -R "$GITHUB_REPOSITORY" --title "sd-cli $TAG (CUDA, T4)" --notes "stable-diffusion.cpp $TAG built from https://github.com/leejet/stable-diffusion.cpp (MIT)"
+          gh release upload "sdcli-$TAG" sd-cli-cuda-t4.tar.gz -R "$GITHUB_REPOSITORY" --clobber
