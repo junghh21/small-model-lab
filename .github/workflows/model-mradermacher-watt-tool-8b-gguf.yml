@@ -1,0 +1,16 @@
+name: model-mradermacher-watt-tool-8b-gguf
+run-name: model-mradermacher-watt-tool-8b-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-mradermacher-watt-tool-8b-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-mradermacher-watt-tool-8b-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "mradermacher/watt-tool-8B-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
