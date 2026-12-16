@@ -1,0 +1,16 @@
+name: model-ccore-qwen3-5-4b-3d-coder
+run-name: model-ccore-qwen3-5-4b-3d-coder ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-ccore-qwen3-5-4b-3d-coder]
+permissions:
+  contents: read
+concurrency:
+  group: lab-ccore-qwen3-5-4b-3d-coder-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "ccore/Qwen3.5-4B-3D-Coder"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
