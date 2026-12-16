@@ -1,0 +1,16 @@
+name: model-fdtn-ai-foundation-sec-1-1-8b-instruct-q4-k-m-gguf
+run-name: model-fdtn-ai-foundation-sec-1-1-8b-instruct-q4-k-m-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-fdtn-ai-foundation-sec-1-1-8b-instruct-q4-k-m-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-fdtn-ai-foundation-sec-1-1-8b-instruct-q4-k-m-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
