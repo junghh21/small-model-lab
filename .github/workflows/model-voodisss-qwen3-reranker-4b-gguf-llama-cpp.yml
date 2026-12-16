@@ -1,0 +1,16 @@
+name: model-voodisss-qwen3-reranker-4b-gguf-llama-cpp
+run-name: model-voodisss-qwen3-reranker-4b-gguf-llama-cpp ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-voodisss-qwen3-reranker-4b-gguf-llama-cpp]
+permissions:
+  contents: read
+concurrency:
+  group: lab-voodisss-qwen3-reranker-4b-gguf-llama-cpp-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Voodisss/Qwen3-Reranker-4B-GGUF-llama_cpp"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
