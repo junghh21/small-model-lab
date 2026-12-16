@@ -1,873 +1,976 @@
 {
-  "models": [
+ "models": [
+  {
+   "id": "ggml-org/SmolVLM-500M-Instruct-GGUF",
+   "repo": "ggml-org/SmolVLM-500M-Instruct-GGUF",
+   "file": "SmolVLM-500M-Instruct-Q8_0.gguf",
+   "bytes": 436806912,
+   "sha256": "9d4612de6a42214499e301494a3ecc2be0abdd9de44e663bda63f1152fad1bf4",
+   "mmproj": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf",
+   "mmproj_bytes": 108783360,
+   "mmproj_sha256": "d1eb8b6b23979205fdf63703ed10f788131a3f812c7b1f72e0119d5d81295150",
+   "params": 409252800,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 48.6,
+   "format_ok": true,
+   "verified_at": "2026-12-11T04:13:55+00:00",
+   "kaggle": "ml-smolvlm-500m-instruct-94a81b"
+  },
+  {
+   "id": "Qwen/Qwen3-0.6B-GGUF",
+   "repo": "Qwen/Qwen3-0.6B-GGUF",
+   "file": "Qwen3-0.6B-Q8_0.gguf",
+   "bytes": 639446688,
+   "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+   "params": 596049920,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 40.2,
+   "format_ok": true,
+   "verified_at": "2026-12-11T04:14:03+00:00",
+   "kaggle": "ml-qwen3-0-6b-ee16cd"
+  },
+  {
+   "id": "qvac/VisionPsy2-850M-GGUF",
+   "repo": "qvac/VisionPsy2-850M-GGUF",
+   "file": "VisionPsy2-850M-q4_k_m-imat.gguf",
+   "bytes": 463741120,
+   "sha256": "099b4eb34a15721bcc30f0213b8e46de86b2a7a4408b9d3c27cb1770233b4c46",
+   "mmproj": "mmproj-VisionPsy2-850M-q8.gguf",
+   "mmproj_bytes": 113564288,
+   "mmproj_sha256": "fb80f1cd24bc14b359cc19e5507bcd27b002b52bf82efe9e2810fed435cbc5d8",
+   "params": 752393024,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 63.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T04:23:28+00:00",
+   "kaggle": "ml-visionpsy2-850m-ee905b"
+  },
+  {
+   "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+   "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
+   "file": "Nanbeige4.3-3B-Q4_K_M.gguf",
+   "bytes": 2793675360,
+   "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
+   "params": 4169800704,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 8.8,
+   "format_ok": true,
+   "verified_at": "2026-12-11T04:24:00+00:00",
+   "kaggle": "ml-nanbeige4-3-3b-0c3196"
+  },
+  {
+   "id": "unsloth/Qwen3.5-0.8B-GGUF",
+   "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+   "file": "Qwen3.5-0.8B-Q4_K_M.gguf",
+   "bytes": 532517120,
+   "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 204987232,
+   "mmproj_sha256": "56e4c6cfe73b0c82e3e82bc518d7591997e61d81f723fc41a586f4fa69ea2453",
+   "params": 752393024,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 23.9,
+   "format_ok": true,
+   "verified_at": "2026-12-11T05:34:53+00:00",
+   "kaggle": "ml-qwen3-5-0-8b-6db0ba"
+  },
+  {
+   "id": "unsloth/Qwen3.5-2B-GGUF",
+   "repo": "unsloth/Qwen3.5-2B-GGUF",
+   "file": "Qwen3.5-2B-Q4_K_M.gguf",
+   "bytes": 1280835840,
+   "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 668227264,
+   "mmproj_sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7",
+   "params": 1881825088,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 12.3,
+   "format_ok": true,
+   "verified_at": "2026-12-11T05:35:58+00:00",
+   "kaggle": "ml-qwen3-5-2b-b43cef"
+  },
+  {
+   "id": "unsloth/Qwen3.5-4B-GGUF",
+   "repo": "unsloth/Qwen3.5-4B-GGUF",
+   "file": "Qwen3.5-4B-Q4_K_M.gguf",
+   "bytes": 2740937888,
+   "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 672423616,
+   "mmproj_sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864",
+   "params": 4205751296,
+   "vlm": true,
+   "load_s": 4.0,
+   "tps": 6.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T05:37:45+00:00",
+   "kaggle": "ml-qwen3-5-4b-81c0fa"
+  },
+  {
+   "id": "unsloth/Qwen3.5-9B-GGUF",
+   "repo": "unsloth/Qwen3.5-9B-GGUF",
+   "file": "Qwen3.5-9B-Q4_K_M.gguf",
+   "bytes": 5680522464,
+   "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 918166080,
+   "mmproj_sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
+   "params": 8953803264,
+   "vlm": true,
+   "load_s": 6.0,
+   "tps": 3.5,
+   "format_ok": true,
+   "verified_at": "2026-12-11T05:40:49+00:00",
+   "kaggle": "ml-qwen3-5-9b-ef4a2c"
+  },
+  {
+   "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-0.5B-GGUF",
+   "repo": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-0.5B-GGUF",
+   "file": "HyperCLOVAX-SEED-Text-Instruct-0.5B-Q4_K_M.gguf",
+   "bytes": 431882784,
+   "sha256": "bc6a93b452648e8e90b06dc04f81edbdce9703fa76bdf589a63cc8418699d44f",
+   "params": 679527424,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 26.5,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:31:46+00:00",
+   "kaggle": "ml-hyperclovax-seed-text-instruct-0-5b-556839"
+  },
+  {
+   "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
+   "repo": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
+   "file": "HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M.gguf",
+   "bytes": 1006572160,
+   "sha256": "6e0841f886f55411327d4659308f2408424f0ac55a2d32f60a49f470c71381a6",
+   "params": 1585547264,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 11.7,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:32:39+00:00",
+   "kaggle": "ml-hyperclovax-seed-text-instruct-1-5b-a63b97"
+  },
+  {
+   "id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
+   "repo": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
+   "file": "EXAONE-3.5-2.4B-Instruct-Q4_K_M.gguf",
+   "bytes": 1644918272,
+   "sha256": "1660a3794acc33437137faab5cb3fb2b2c4191d0a4ec991d4c31a7197cb2cdbf",
+   "params": 2667471400,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 9.9,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:34:15+00:00",
+   "kaggle": "ml-exaone-3-5-2-4b-instruct-5e2e2a"
+  },
+  {
+   "id": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
+   "repo": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
+   "file": "kanana-1.5-2.1b-instruct-2505-Q4_K_M.gguf",
+   "bytes": 1522796768,
+   "sha256": "63cff72b7e963ee34e2e26df0d95441f30c3a15bf53a17ef3e4c2e16dceb9f14",
+   "params": 2316824832,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 27.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:40:20+00:00",
+   "kaggle": "ml-kanana-1-5-2-1b-instruct-2505-a2b6d4"
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "file": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+   "bytes": 4094252352,
+   "sha256": "ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014",
+   "params": 4647450147,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 21.7,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:41:47+00:00",
+   "kaggle": "ml-nvidia-nemotron-3-5-bolt-e2b-2gb-f446de"
+  },
+  {
+   "id": "markldn/Unlimited-SVG-GGUF",
+   "repo": "markldn/Unlimited-SVG-GGUF",
+   "file": "Unlimited-SVG-Q8_0.gguf",
+   "bytes": 3125988384,
+   "sha256": "e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1",
+   "mmproj": "mmproj-Unlimited-SVG-F16.gguf",
+   "mmproj_bytes": 825245696,
+   "mmproj_sha256": "e227ad3627b131b3cf6b3a97d15135f30cacd45df3925b377bfbd15d1805f13a",
+   "params": 2934734080,
+   "vlm": true,
+   "load_s": 2.0,
+   "tps": 42.7,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:44:06+00:00",
+   "kaggle": "ml-unlimited-svg-cda588",
+   "special": [
+    "svg"
+   ]
+  },
+  {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "file": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+   "bytes": 6180446624,
+   "sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
+   "params": 7518069290,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 12.1,
+   "format_ok": true,
+   "verified_at": "2026-12-11T06:47:16+00:00",
+   "kaggle": "ml-nvidia-nemotron-3-5-bolt-e4b-4gb-c165db"
+  },
+  {
+   "id": "NoMusic/LSLM-1",
+   "repo": "NoMusic/LSLM-1",
+   "file": "lslm1-Q8_0.gguf",
+   "bytes": 269735040,
+   "sha256": "9cff2adfa4e32eb2941ff8cdf55ad2a46e73fb436c85e99f5ccf08079355476e",
+   "params": 253010944,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 72.3,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:18:07+00:00",
+   "kaggle": "ml-lslm-1-f98400"
+  },
+  {
+   "id": "webAI-Official/TwIL-8B",
+   "repo": "webAI-Official/TwIL-8B",
+   "file": "TwIL-8B-Q4_K_M-balanced.gguf",
+   "bytes": 5347917568,
+   "sha256": "17bda82d2608ca61b6aca48394f212349ef1515d0d9a2e6edee06619152faa0e",
+   "params": 8791592960,
+   "vlm": false,
+   "load_s": 8.1,
+   "tps": 5.0,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:19:40+00:00",
+   "kaggle": "ml-twil-8b-317d8d"
+  },
+  {
+   "id": "ornith-ai/Ornith-1.5-9B-GGUF",
+   "repo": "ornith-ai/Ornith-1.5-9B-GGUF",
+   "file": "Ornith-1.5-9B-Q4_K_M.gguf",
+   "bytes": 5780090816,
+   "sha256": "70c112196e0b7023803c9762752e46d29e612a92c83f995bc3ba1ceb07e8fab6",
+   "params": 9197093888,
+   "vlm": false,
+   "load_s": 6.1,
+   "tps": 4.9,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:25:54+00:00",
+   "kaggle": "ml-ornith-1-5-9b-d59b28"
+  },
+  {
+   "id": "LiquidAI/LFM3-1.7B-GGUF",
+   "repo": "LiquidAI/LFM3-1.7B-GGUF",
+   "file": "LFM3-1.7B-Q4_K_M.gguf",
+   "bytes": 1099627808,
+   "sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+   "params": 1728801600,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 20.5,
+   "format_ok": true,
+   "verified_at": "2026-12-11T19:31:09+00:00",
+   "kaggle": "ml-lfm3-1-7b-484ca7"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+   "bytes": 11876524128,
+   "sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
+   "parts": [
     {
-      "id": "ggml-org/SmolVLM-500M-Instruct-GGUF",
-      "repo": "ggml-org/SmolVLM-500M-Instruct-GGUF",
-      "file": "SmolVLM-500M-Instruct-Q8_0.gguf",
-      "bytes": 436806912,
-      "sha256": "9d4612de6a42214499e301494a3ecc2be0abdd9de44e663bda63f1152fad1bf4",
-      "mmproj": "mmproj-SmolVLM-500M-Instruct-Q8_0.gguf",
-      "mmproj_bytes": 108783360,
-      "mmproj_sha256": "d1eb8b6b23979205fdf63703ed10f788131a3f812c7b1f72e0119d5d81295150",
-      "params": 409252800,
-      "vlm": true,
-      "load_s": 2.0,
-      "tps": 48.6,
-      "format_ok": true,
-      "verified_at": "2026-12-11T04:13:55+00:00",
-      "kaggle": "ml-smolvlm-500m-instruct-94a81b"
-    },
-    {
-      "id": "Qwen/Qwen3-0.6B-GGUF",
-      "repo": "Qwen/Qwen3-0.6B-GGUF",
-      "file": "Qwen3-0.6B-Q8_0.gguf",
-      "bytes": 639446688,
-      "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
-      "params": 596049920,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 40.2,
-      "format_ok": true,
-      "verified_at": "2026-12-11T04:14:03+00:00",
-      "kaggle": "ml-qwen3-0-6b-ee16cd"
-    },
-    {
-      "id": "qvac/VisionPsy2-850M-GGUF",
-      "repo": "qvac/VisionPsy2-850M-GGUF",
-      "file": "VisionPsy2-850M-q4_k_m-imat.gguf",
-      "bytes": 463741120,
-      "sha256": "099b4eb34a15721bcc30f0213b8e46de86b2a7a4408b9d3c27cb1770233b4c46",
-      "mmproj": "mmproj-VisionPsy2-850M-q8.gguf",
-      "mmproj_bytes": 113564288,
-      "mmproj_sha256": "fb80f1cd24bc14b359cc19e5507bcd27b002b52bf82efe9e2810fed435cbc5d8",
-      "params": 752393024,
-      "vlm": true,
-      "load_s": 2.0,
-      "tps": 63.0,
-      "format_ok": true,
-      "verified_at": "2026-12-11T04:23:28+00:00",
-      "kaggle": "ml-visionpsy2-850m-ee905b"
-    },
-    {
-      "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
-      "repo": "Nanbeige/Nanbeige4.3-3B-GGUF",
-      "file": "Nanbeige4.3-3B-Q4_K_M.gguf",
-      "bytes": 2793675360,
-      "sha256": "13e6af49c47760a4f05cb438ca6d0828ff351f937e9f3fd78ae87a54b23c67d8",
-      "params": 4169800704,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 8.8,
-      "format_ok": true,
-      "verified_at": "2026-12-11T04:24:00+00:00",
-      "kaggle": "ml-nanbeige4-3-3b-0c3196"
-    },
-    {
-      "id": "unsloth/Qwen3.5-0.8B-GGUF",
-      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
-      "file": "Qwen3.5-0.8B-Q4_K_M.gguf",
-      "bytes": 532517120,
-      "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 204987232,
-      "mmproj_sha256": "56e4c6cfe73b0c82e3e82bc518d7591997e61d81f723fc41a586f4fa69ea2453",
-      "params": 752393024,
-      "vlm": true,
-      "load_s": 2.0,
-      "tps": 23.9,
-      "format_ok": true,
-      "verified_at": "2026-12-11T05:34:53+00:00",
-      "kaggle": "ml-qwen3-5-0-8b-6db0ba"
-    },
-    {
-      "id": "unsloth/Qwen3.5-2B-GGUF",
-      "repo": "unsloth/Qwen3.5-2B-GGUF",
-      "file": "Qwen3.5-2B-Q4_K_M.gguf",
-      "bytes": 1280835840,
-      "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 668227264,
-      "mmproj_sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7",
-      "params": 1881825088,
-      "vlm": true,
-      "load_s": 2.0,
-      "tps": 12.3,
-      "format_ok": true,
-      "verified_at": "2026-12-11T05:35:58+00:00",
-      "kaggle": "ml-qwen3-5-2b-b43cef"
-    },
-    {
-      "id": "unsloth/Qwen3.5-4B-GGUF",
-      "repo": "unsloth/Qwen3.5-4B-GGUF",
-      "file": "Qwen3.5-4B-Q4_K_M.gguf",
-      "bytes": 2740937888,
-      "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 672423616,
-      "mmproj_sha256": "cd88edcf8d031894960bb0c9c5b9b7e1fea6ebee02b9f7ce925a00d12891f864",
-      "params": 4205751296,
-      "vlm": true,
-      "load_s": 4.0,
-      "tps": 6.0,
-      "format_ok": true,
-      "verified_at": "2026-12-11T05:37:45+00:00",
-      "kaggle": "ml-qwen3-5-4b-81c0fa"
-    },
-    {
-      "id": "unsloth/Qwen3.5-9B-GGUF",
-      "repo": "unsloth/Qwen3.5-9B-GGUF",
-      "file": "Qwen3.5-9B-Q4_K_M.gguf",
-      "bytes": 5680522464,
-      "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 918166080,
-      "mmproj_sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
-      "params": 8953803264,
-      "vlm": true,
-      "load_s": 6.0,
-      "tps": 3.5,
-      "format_ok": true,
-      "verified_at": "2026-12-11T05:40:49+00:00",
-      "kaggle": "ml-qwen3-5-9b-ef4a2c"
-    },
-    {
-      "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-0.5B-GGUF",
-      "repo": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-0.5B-GGUF",
-      "file": "HyperCLOVAX-SEED-Text-Instruct-0.5B-Q4_K_M.gguf",
-      "bytes": 431882784,
-      "sha256": "bc6a93b452648e8e90b06dc04f81edbdce9703fa76bdf589a63cc8418699d44f",
-      "params": 679527424,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 26.5,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:31:46+00:00",
-      "kaggle": "ml-hyperclovax-seed-text-instruct-0-5b-556839"
-    },
-    {
-      "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
-      "repo": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
-      "file": "HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M.gguf",
-      "bytes": 1006572160,
-      "sha256": "6e0841f886f55411327d4659308f2408424f0ac55a2d32f60a49f470c71381a6",
-      "params": 1585547264,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 11.7,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:32:39+00:00",
-      "kaggle": "ml-hyperclovax-seed-text-instruct-1-5b-a63b97"
-    },
-    {
-      "id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
-      "repo": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF",
-      "file": "EXAONE-3.5-2.4B-Instruct-Q4_K_M.gguf",
-      "bytes": 1644918272,
-      "sha256": "1660a3794acc33437137faab5cb3fb2b2c4191d0a4ec991d4c31a7197cb2cdbf",
-      "params": 2667471400,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 9.9,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:34:15+00:00",
-      "kaggle": "ml-exaone-3-5-2-4b-instruct-5e2e2a"
-    },
-    {
-      "id": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
-      "repo": "horongbul/kanana-1.5-2.1b-instruct-2505-GGUF",
-      "file": "kanana-1.5-2.1b-instruct-2505-Q4_K_M.gguf",
-      "bytes": 1522796768,
-      "sha256": "63cff72b7e963ee34e2e26df0d95441f30c3a15bf53a17ef3e4c2e16dceb9f14",
-      "params": 2316824832,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 27.0,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:40:20+00:00",
-      "kaggle": "ml-kanana-1-5-2-1b-instruct-2505-a2b6d4"
-    },
-    {
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-      "file": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
-      "bytes": 4094252352,
-      "sha256": "ca72b685d193c997f7a118aa00d95bf82b6ca69de7b91e540b4b602ac570c014",
-      "params": 4647450147,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 21.7,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:41:47+00:00",
-      "kaggle": "ml-nvidia-nemotron-3-5-bolt-e2b-2gb-f446de"
-    },
-    {
-      "id": "markldn/Unlimited-SVG-GGUF",
-      "repo": "markldn/Unlimited-SVG-GGUF",
-      "file": "Unlimited-SVG-Q8_0.gguf",
-      "bytes": 3125988384,
-      "sha256": "e35778a7dd13d9cf1fa2a506e918c3d665d90226a5054f36d1a410db0dcfcaa1",
-      "mmproj": "mmproj-Unlimited-SVG-F16.gguf",
-      "mmproj_bytes": 825245696,
-      "mmproj_sha256": "e227ad3627b131b3cf6b3a97d15135f30cacd45df3925b377bfbd15d1805f13a",
-      "params": 2934734080,
-      "vlm": true,
-      "load_s": 2.0,
-      "tps": 42.7,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:44:06+00:00",
-      "kaggle": "ml-unlimited-svg-cda588",
-      "special": [
-        "svg"
-      ]
-    },
-    {
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-      "file": "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
-      "bytes": 6180446624,
-      "sha256": "813360d24b7a366bd376f6ad479d4064d33c00568a9ca69eee514832f31f6514",
-      "params": 7518069290,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 12.1,
-      "format_ok": true,
-      "verified_at": "2026-12-11T06:47:16+00:00",
-      "kaggle": "ml-nvidia-nemotron-3-5-bolt-e4b-4gb-c165db"
-    },
-    {
-      "id": "NoMusic/LSLM-1",
-      "repo": "NoMusic/LSLM-1",
-      "file": "lslm1-Q8_0.gguf",
-      "bytes": 269735040,
-      "sha256": "9cff2adfa4e32eb2941ff8cdf55ad2a46e73fb436c85e99f5ccf08079355476e",
-      "params": 253010944,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 72.3,
-      "format_ok": true,
-      "verified_at": "2026-12-11T19:18:07+00:00",
-      "kaggle": "ml-lslm-1-f98400"
-    },
-    {
-      "id": "webAI-Official/TwIL-8B",
-      "repo": "webAI-Official/TwIL-8B",
-      "file": "TwIL-8B-Q4_K_M-balanced.gguf",
-      "bytes": 5347917568,
-      "sha256": "17bda82d2608ca61b6aca48394f212349ef1515d0d9a2e6edee06619152faa0e",
-      "params": 8791592960,
-      "vlm": false,
-      "load_s": 8.1,
-      "tps": 5.0,
-      "format_ok": true,
-      "verified_at": "2026-12-11T19:19:40+00:00",
-      "kaggle": "ml-twil-8b-317d8d"
-    },
-    {
-      "id": "ornith-ai/Ornith-1.5-9B-GGUF",
-      "repo": "ornith-ai/Ornith-1.5-9B-GGUF",
-      "file": "Ornith-1.5-9B-Q4_K_M.gguf",
-      "bytes": 5780090816,
-      "sha256": "70c112196e0b7023803c9762752e46d29e612a92c83f995bc3ba1ceb07e8fab6",
-      "params": 9197093888,
-      "vlm": false,
-      "load_s": 6.1,
-      "tps": 4.9,
-      "format_ok": true,
-      "verified_at": "2026-12-11T19:25:54+00:00",
-      "kaggle": "ml-ornith-1-5-9b-d59b28"
-    },
-    {
-      "id": "LiquidAI/LFM3-1.7B-GGUF",
-      "repo": "LiquidAI/LFM3-1.7B-GGUF",
-      "file": "LFM3-1.7B-Q4_K_M.gguf",
-      "bytes": 1099627808,
-      "sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
-      "params": 1728801600,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 20.5,
-      "format_ok": true,
-      "verified_at": "2026-12-11T19:31:09+00:00",
-      "kaggle": "ml-lfm3-1-7b-484ca7"
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF",
-      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
-      "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
-      "bytes": 11876524128,
-      "sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
-      "parts": [
-        {
-          "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
-          "bytes": 11520258240,
-          "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
-        }
-      ],
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 899283200,
-      "mmproj_sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
-      "ssd": true,
-      "vlm": true,
-      "params": 35000000000,
-      "verified_at": null,
-      "gpu": true
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF@cpu",
-      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
-      "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
-      "bytes": 11876524128,
-      "sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
-      "parts": [
-        {
-          "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
-          "bytes": 11520258240,
-          "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
-        }
-      ],
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 899283200,
-      "mmproj_sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
-      "ssd": true,
-      "vlm": true,
-      "params": 35000000000,
-      "verified_at": null
-    },
-    {
-      "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-      "repo": "unsloth/gemma-4-26B-A4B-it-GGUF",
-      "file": "gemma-4-26B-A4B-it-UD-IQ3_XXS.gguf",
-      "bytes": 11416548832,
-      "sha256": "3b7aec683e176e1d957d007e0fb590611d82aec4db358d99b7f9714b6bc7bfc2",
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 1193058784,
-      "mmproj_sha256": "418a6d8723067cd712235facbbc5cba6c8fbbd413fc1292d2aace5a027d5a42f",
-      "big": true,
-      "vlm": true,
-      "params": 26000000000,
-      "verified_at": null
-    },
-    {
-      "id": "unsloth/Qwen4-35B-A3B-GGUF@t4x2",
-      "repo": "unsloth/Qwen4-35B-A3B-GGUF",
-      "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
-      "bytes": 11876524128,
-      "sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
-      "parts": [
-        {
-          "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
-          "bytes": 11520258240,
-          "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
-        }
-      ],
-      "mmproj": "mmproj-F16.gguf",
-      "mmproj_bytes": 899283200,
-      "mmproj_sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
-      "ssd": true,
-      "vlm": true,
-      "params": 35000000000,
-      "verified_at": null,
-      "gpu": true,
-      "venue": "kaggle"
-    },
-    {
-      "id": "openbmb/MiniCPM5-2B-GGUF",
-      "repo": "openbmb/MiniCPM5-2B-GGUF",
-      "file": "MiniCPM5-2B-Q4_K_M.gguf",
-      "bytes": 1561318368,
-      "sha256": "ec2d5801640099e97d8d7e8003ad4d81f336e757811f03a26173dddf386602fd",
-      "params": 2516756480,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 25.1,
-      "format_ok": true,
-      "verified_at": "2026-12-12T19:18:59+00:00",
-      "kaggle": "ml-minicpm5-2b-bd04d3"
-    },
-    {
-      "id": "XHToken/Spark-X2.6-4B-GGUF",
-      "repo": "XHToken/Spark-X2.6-4B-GGUF",
-      "file": "Spark-X2.6-4B-Q4_K_M.gguf",
-      "bytes": 3543441312,
-      "sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
-      "params": 4447623680,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 13.3,
-      "format_ok": true,
-      "verified_at": "2026-12-12T19:20:32+00:00",
-      "kaggle": "ml-spark-x2-6-4b-0e2303"
-    },
-    {
-      "id": "Zyphra/ZAYA1.5-8B-Diffusion-GGUF",
-      "repo": "Zyphra/ZAYA1.5-8B-Diffusion-GGUF",
-      "file": "Zaya1.5-8B-Diffusion-Q4_K_M.gguf",
-      "bytes": 5614457952,
-      "sha256": "bc3200b06c84314d1cf08e03df7cd632cadee3c78572664b96a755ec3c87e0e1",
-      "params": 8840069624,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 30.0,
-      "format_ok": true,
-      "verified_at": "2026-12-12T19:22:56+00:00",
-      "kaggle": "ml-zaya1-5-8b-diffusion-ddb99d"
-    },
-    {
-      "id": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
-      "repo": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
-      "file": "gemma4-v2-Q4_K_M.gguf",
-      "bytes": 7381381664,
-      "sha256": "0b9506cab36f7f818e34f9c0f5a3d6568d0b37100f3a3e1092e2eec3c4c96791",
-      "params": 11907350576,
-      "vlm": false,
-      "load_s": 42.3,
-      "tps": 5.1,
-      "format_ok": true,
-      "verified_at": "2026-12-12T19:27:59+00:00",
-      "kaggle": "ml-gemma-4-12b-agentic-fable5-composer2-5-38846b"
-    },
-    {
-      "id": "Mincofficial/Minico-M2-1.7B-GGUF",
-      "repo": "Mincofficial/Minico-M2-1.7B-GGUF",
-      "file": "Minico-M2-1.7B-Q4_K_M.gguf",
-      "bytes": 1099628576,
-      "sha256": "af08c459099d2cd27863e2f4596967e513a4142d95341e44329b300513a37546",
-      "params": 1728801600,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 13.7,
-      "format_ok": true,
-      "verified_at": "2026-12-13T19:20:49+00:00",
-      "kaggle": "ml-minico-m2-1-7b-5920be"
-    },
-    {
-      "id": "jialinyyzz/humanizer",
-      "repo": "jialinyyzz/humanizer",
-      "file": "humanizer-12b-Q4_K_M.gguf",
-      "bytes": 7625160864,
-      "sha256": "2229574dec5178629575ee4a153dfee7d9e924ab997d0ad9d2ac622b67e44834",
-      "params": 11907350576,
-      "vlm": false,
-      "load_s": 10.0,
-      "tps": 2.0,
-      "format_ok": true,
-      "verified_at": "2026-12-13T19:24:21+00:00",
-      "kaggle": "ml-humanizer-b67f7a"
-    },
-    {
-      "id": "ccore/Qwen3.5-4B-GLB-3D-Coder",
-      "repo": "ccore/Qwen3.5-4B-GLB-3D-Coder",
-      "file": "Qwen3.5-4B-GLB-3D-Coder-Q4_K_M.gguf",
-      "bytes": 2708804128,
-      "sha256": "3907128f3d98bbe33a38b554766aa79be5d989793836824293f713f57f34bc22",
-      "params": 4205751296,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 5.4,
-      "format_ok": true,
-      "verified_at": "2026-12-13T19:31:41+00:00",
-      "kaggle": "ml-qwen3-5-4b-glb-3d-coder-57190f",
-      "special": [
-        "3d"
-      ]
-    },
-    {
-      "id": "Qwen/Qwen3-8B-GGUF",
-      "repo": "Qwen/Qwen3-8B-GGUF",
-      "file": "Qwen3-8B-Q4_K_M.gguf",
-      "bytes": 5027783488,
-      "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
-      "params": 8190735360,
-      "vlm": false,
-      "load_s": 8.1,
-      "tps": 3.4,
-      "format_ok": true,
-      "verified_at": "2026-12-13T19:35:20+00:00",
-      "kaggle": "ml-qwen3-8b-ffef61"
-    },
-    {
-      "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
-      "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
-      "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
-      "bytes": 1117320736,
-      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
-      "params": 1777088000,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 36.2,
-      "format_ok": true,
-      "verified_at": "2026-12-14T19:40:50+00:00",
-      "kaggle": "ml-qwen2-5-1-5b-instruct-ab7243"
-    },
-    {
-      "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
-      "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
-      "file": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
-      "bytes": 4683073536,
-      "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
-      "params": 7615616512,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 9.1,
-      "format_ok": true,
-      "verified_at": "2026-12-14T19:46:02+00:00",
-      "kaggle": "ml-qwen2-5-coder-7b-instruct-fd6a4f"
-    },
-    {
-      "id": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
-      "repo": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
-      "file": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
-      "bytes": 1117320768,
-      "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
-      "params": 1777088000,
-      "vlm": false,
-      "load_s": 2.0,
-      "tps": 26.4,
-      "format_ok": true,
-      "verified_at": "2026-12-15T19:20:34+00:00",
-      "kaggle": "ml-qwen2-5-coder-1-5b-instruct-85f8d9"
-    },
-    {
-      "id": "Qwen/Qwen3-4B-GGUF",
-      "repo": "Qwen/Qwen3-4B-GGUF",
-      "file": "Qwen3-4B-Q4_K_M.gguf",
-      "bytes": 2497280256,
-      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
-      "params": 4022468096,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 12.3,
-      "format_ok": true,
-      "verified_at": "2026-12-15T19:22:04+00:00",
-      "kaggle": "ml-qwen3-4b-e7ca61"
-    },
-    {
-      "id": "ngquocvinh/Nanbeige4.3-3B-GGUF",
-      "repo": "ngquocvinh/Nanbeige4.3-3B-GGUF",
-      "file": "Nanbeige4.3-3B-Q4_K_M.gguf",
-      "bytes": 2574807968,
-      "sha256": "70acf1dd3690e231c874eab0ad8b76857be28fe91790c12031a50969b76e12b8",
-      "params": 4169800704,
-      "vlm": false,
-      "load_s": 4.0,
-      "tps": 7.4,
-      "format_ok": true,
-      "verified_at": "2026-12-15T19:25:46+00:00",
-      "kaggle": "ml-nanbeige4-3-3b-3837f7"
-    },
-    {
-      "id": "ornith-ai/Ornith-1.0-9B-GGUF",
-      "repo": "ornith-ai/Ornith-1.0-9B-GGUF",
-      "file": "ornith-1.0-9b-Q4_K_M.gguf",
-      "bytes": 5629108704,
-      "sha256": "5720d1f671b4996481274fffe01868c3c36e87c135cc8538471cc7bd6087b106",
-      "params": 8953803264,
-      "vlm": false,
-      "load_s": 6.0,
-      "tps": 6.2,
-      "format_ok": true,
-      "verified_at": "2026-12-15T19:28:29+00:00",
-      "kaggle": "ml-ornith-1-0-9b-8584f2"
-    },
-    {
-      "id": "bartowski/NuExtract-v1.5-GGUF",
-      "repo": "bartowski/NuExtract-v1.5-GGUF",
-      "file": "NuExtract-v1.5-Q4_K_M.gguf",
-      "bytes": 2393232800,
-      "sha256": "0db8d385745db71a5760feefa81dc1e99b38e3d243d0a5cced12a499e0ec6457",
-      "vlm": false,
-      "params": 3821079648,
-      "special": [
-        "json"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "bartowski/llama-3-sqlcoder-8b-GGUF",
-      "repo": "bartowski/llama-3-sqlcoder-8b-GGUF",
-      "file": "llama-3-sqlcoder-8b-Q4_K_M.gguf",
-      "bytes": 4920734240,
-      "sha256": "cadc00d5e1e8aa11b5650ba9faad9eb976d864f40fbfb071a6b6a8b2d90060a4",
-      "vlm": false,
-      "params": 8030261248,
-      "special": [
-        "sql"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "Salesforce/xLAM-2-3b-fc-r-gguf",
-      "repo": "Salesforce/xLAM-2-3b-fc-r-gguf",
-      "file": "xLAM-2-3B-fc-r-Q4_K_M.gguf",
-      "bytes": 1929902656,
-      "sha256": "bd1a0480eadf5eddced7159e4b7aa68cc3cb47715d7410c99d3b4c485e47ae43",
-      "vlm": false,
-      "params": 3085938688,
-      "special": [
-        "tool"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "mradermacher/watt-tool-8B-GGUF",
-      "repo": "mradermacher/watt-tool-8B-GGUF",
-      "file": "watt-tool-8B.Q4_K_M.gguf",
-      "bytes": 4920735648,
-      "sha256": "33706b165cd6777e29fdcd777ba1e09bd3b2006b428014e1bad17df3902ec1e7",
-      "vlm": false,
-      "params": 8030261312,
-      "special": [
-        "tool"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
-      "repo": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
-      "file": "foundation-sec-1.1-8b-instruct-q4_k_m.gguf",
-      "bytes": 4920780160,
-      "sha256": "5813d725b38f0da1eac34486e44b70b0f728c2e2881c96873def69e76f8421ed",
-      "vlm": false,
-      "params": 8030326848,
-      "special": [
-        "sec"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF",
-      "repo": "segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF",
-      "file": "Lily-7B-Instruct-v0.2.Q4_K_M.gguf",
-      "bytes": 4368439552,
-      "sha256": "7a65855a499f4cb41ccfbca00df3022884beaa6be74c3067eb5e0ee9206ceb29",
-      "vlm": false,
-      "params": 7241732096,
-      "special": [
-        "sec"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "second-state/Osmosis-Structure-0.6B-GGUF",
-      "repo": "second-state/Osmosis-Structure-0.6B-GGUF",
-      "file": "Osmosis-Structure-0.6B-Q8_0.gguf",
-      "bytes": 639442560,
-      "sha256": "c7e1c73972a51e898989862bdac91b236b922f5165e0ce81b6397f00d52e938e",
-      "vlm": false,
-      "params": 596049920,
-      "special": [
-        "json"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "ggml-org/DeepSeek-OCR-GGUF",
-      "repo": "ggml-org/DeepSeek-OCR-GGUF",
-      "file": "DeepSeek-OCR-Q8_0.gguf",
-      "bytes": 3126139712,
-      "sha256": "81ede3e256230707dccf7fa052570c3a939d57db99de655f43cbb1a830d14d92",
-      "mmproj": "mmproj-DeepSeek-OCR-Q8_0.gguf",
-      "mmproj_bytes": 447856768,
-      "mmproj_sha256": "786c9b5159898de3d1d94a102836df559fed0bcf09f41a32f62c3219b0e278e0",
-      "vlm": true,
-      "params": 2934734080,
-      "special": [
-        "ocr"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "ccore/Qwen3.5-4B-3D-Coder",
-      "repo": "ccore/Qwen3.5-4B-3D-Coder",
-      "file": "Qwen3.5-4B-3D-Coder-Q4_K_M.gguf",
-      "bytes": 2708804096,
-      "sha256": "32c37c83d3ca055d30aefa679f1a1670d3e2eb889ee7cc805792d53f219cfae8",
-      "mmproj": "mmproj-Qwen3.5-4B-BF16.gguf",
-      "mmproj_bytes": 675568768,
-      "mmproj_sha256": "ae08d9d7eceb8f2d0672d61b5e6aa78b611f2942b55ed71d21414980cc454b91",
-      "vlm": true,
-      "params": 4205751296,
-      "special": [
-        "3d"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "yuvit-batra/qwen2.5-coder-7b-cadquery-gguf",
-      "repo": "yuvit-batra/qwen2.5-coder-7b-cadquery-gguf",
-      "file": "qwen2.5-coder-7b-cadquery-Q4_K_M.gguf",
-      "bytes": 4683073984,
-      "sha256": "741e1d7fef506a2a07bf3de2f31492fdbcc9618fa6eac74834ec8749d9500292",
-      "vlm": false,
-      "params": 7615616512,
-      "special": [
-        "cad"
-      ],
-      "verified_at": null
-    },
-    {
-      "id": "leejet/FLUX.1-dev-gguf",
-      "repo": "leejet/FLUX.1-dev-gguf",
-      "file": "flux1-dev-q8_0.gguf",
-      "bytes": 12842640544,
-      "sha256": "f1a060bfcd0b5f57dbb0026ae123dc7ac3651972a9c3283e0e40026fb5fa6952",
-      "params": 12000000000,
-      "vlm": false,
-      "gpu": true,
-      "venue": "colab",
-      "big": true,
-      "image": {
-        "flag": "--diffusion-model",
-        "parts": [
-          {
-            "repo": "Comfy-Org/Lumina_Image_2.0_Repackaged",
-            "file": "split_files/vae/ae.safetensors",
-            "bytes": 335304388,
-            "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
-            "flag": "--vae"
-          },
-          {
-            "repo": "comfyanonymous/flux_text_encoders",
-            "file": "clip_l.safetensors",
-            "bytes": 246144152,
-            "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
-            "flag": "--clip_l"
-          },
-          {
-            "repo": "comfyanonymous/flux_text_encoders",
-            "file": "t5xxl_fp8_e4m3fn.safetensors",
-            "bytes": 4893934904,
-            "sha256": "7d330da4816157540d6bb7838bf63a0f02f573fc48ca4d8de34bb0cbfd514f09",
-            "flag": "--t5xxl"
-          }
-        ],
-        "args": [
-          "--cfg-scale",
-          "1.0",
-          "--sampling-method",
-          "euler",
-          "--steps",
-          "20"
-        ]
-      },
-      "verified_at": null
-    },
-    {
-      "id": "unsloth/flux-3-image-klein-GGUF",
-      "repo": "unsloth/flux-3-image-klein-GGUF",
-      "file": "flux-3-image-klein-Q8_0.gguf",
-      "bytes": 6092755872,
-      "sha256": "af562de40a975439a0f55340221bf48c951e2fc5ad0e11df0bdd73c8091eefcf",
-      "params": 5600000000,
-      "vlm": false,
-      "gpu": true,
-      "venue": "colab",
-      "big": true,
-      "image": {
-        "flag": "--diffusion-model",
-        "parts": [
-          {
-            "repo": "Comfy-Org/flux2-dev",
-            "file": "split_files/vae/flux2-vae.safetensors",
-            "bytes": 336213556,
-            "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
-            "flag": "--vae"
-          },
-          {
-            "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
-            "file": "Qwen3VL-4B-Instruct-Q8_0.gguf",
-            "bytes": 4280406144,
-            "sha256": "054721f478bc5fa6beffb7f38eae575d45298f88cbb8d2f83ef675a727863eb1",
-            "flag": "--llm"
-          }
-        ],
-        "args": [
-          "--cfg-scale",
-          "1.0",
-          "--steps",
-          "16"
-        ]
-      },
-      "verified_at": null
-    },
-    {
-      "id": "second-state/stable-diffusion-3.5-large-GGUF",
-      "repo": "second-state/stable-diffusion-3.5-large-GGUF",
-      "file": "sd3.5_large-Q8_0.gguf",
-      "bytes": 9114470368,
-      "sha256": "36a92671997f657f812fc651706886e46e444c0b8c16d505364b087671240526",
-      "params": 8100000000,
-      "vlm": false,
-      "gpu": true,
-      "venue": "colab",
-      "big": true,
-      "image": {
-        "flag": "--model",
-        "parts": [
-          {
-            "repo": "second-state/stable-diffusion-3.5-large-GGUF",
-            "file": "clip_l.safetensors",
-            "bytes": 246144152,
-            "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
-            "flag": "--clip_l"
-          },
-          {
-            "repo": "second-state/stable-diffusion-3.5-large-GGUF",
-            "file": "clip_g.safetensors",
-            "bytes": 1389382176,
-            "sha256": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4",
-            "flag": "--clip_g"
-          },
-          {
-            "repo": "second-state/stable-diffusion-3.5-large-GGUF",
-            "file": "t5xxl-Q8_0.gguf",
-            "bytes": 5199794784,
-            "sha256": "fc07757bf7ad40eaf612acc7ed0c0a7ab71189979e0b8b4d14601017baca22de",
-            "flag": "--t5xxl"
-          }
-        ],
-        "args": [
-          "--cfg-scale",
-          "4.5",
-          "--sampling-method",
-          "euler",
-          "--steps",
-          "28"
-        ]
-      },
-      "verified_at": null
-    },
-    {
-      "id": "stabilityai/stable-diffusion-xl-base-1.0",
-      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
-      "file": "sd_xl_base_1.0.safetensors",
-      "bytes": 6938078334,
-      "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b",
-      "params": 3500000000,
-      "vlm": false,
-      "gpu": true,
-      "venue": "colab",
-      "big": true,
-      "image": {
-        "flag": "--model",
-        "parts": [
-          {
-            "repo": "madebyollin/sdxl-vae-fp16-fix",
-            "file": "sdxl_vae.safetensors",
-            "bytes": 334641162,
-            "sha256": "235745af8d86bf4a4c1b5b4f529868b37019a10f7c0b2e79ad0abca3a22bc6e1",
-            "flag": "--vae"
-          }
-        ],
-        "args": [
-          "--cfg-scale",
-          "6.0",
-          "--steps",
-          "30"
-        ]
-      },
-      "verified_at": null
+     "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
+     "bytes": 11520258240,
+     "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
     }
-  ],
-  "updated_at": "2026-12-15T19:31:38+00:00"
+   ],
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 899283200,
+   "mmproj_sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
+   "ssd": true,
+   "vlm": true,
+   "params": 35000000000,
+   "verified_at": null,
+   "gpu": true
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF@cpu",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+   "bytes": 11876524128,
+   "sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
+   "parts": [
+    {
+     "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
+     "bytes": 11520258240,
+     "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+    }
+   ],
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 899283200,
+   "mmproj_sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
+   "ssd": true,
+   "vlm": true,
+   "params": 35000000000,
+   "verified_at": null
+  },
+  {
+   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+   "repo": "unsloth/gemma-4-26B-A4B-it-GGUF",
+   "file": "gemma-4-26B-A4B-it-UD-IQ3_XXS.gguf",
+   "bytes": 11416548832,
+   "sha256": "3b7aec683e176e1d957d007e0fb590611d82aec4db358d99b7f9714b6bc7bfc2",
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 1193058784,
+   "mmproj_sha256": "418a6d8723067cd712235facbbc5cba6c8fbbd413fc1292d2aace5a027d5a42f",
+   "big": true,
+   "vlm": true,
+   "params": 26000000000,
+   "verified_at": null
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF@t4x2",
+   "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+   "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+   "bytes": 11876524128,
+   "sha256": "a3279790ac5ed52479275f9d7877f473f98261620541184d51a46d4414e2cc3b",
+   "parts": [
+    {
+     "file": "UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf",
+     "bytes": 11520258240,
+     "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+    }
+   ],
+   "mmproj": "mmproj-F16.gguf",
+   "mmproj_bytes": 899283200,
+   "mmproj_sha256": "3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6",
+   "ssd": true,
+   "vlm": true,
+   "params": 35000000000,
+   "verified_at": null,
+   "gpu": true,
+   "venue": "kaggle"
+  },
+  {
+   "id": "openbmb/MiniCPM5-2B-GGUF",
+   "repo": "openbmb/MiniCPM5-2B-GGUF",
+   "file": "MiniCPM5-2B-Q4_K_M.gguf",
+   "bytes": 1561318368,
+   "sha256": "ec2d5801640099e97d8d7e8003ad4d81f336e757811f03a26173dddf386602fd",
+   "params": 2516756480,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 25.1,
+   "format_ok": true,
+   "verified_at": "2026-12-12T19:18:59+00:00",
+   "kaggle": "ml-minicpm5-2b-bd04d3"
+  },
+  {
+   "id": "XHToken/Spark-X2.6-4B-GGUF",
+   "repo": "XHToken/Spark-X2.6-4B-GGUF",
+   "file": "Spark-X2.6-4B-Q4_K_M.gguf",
+   "bytes": 3543441312,
+   "sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+   "params": 4447623680,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 13.3,
+   "format_ok": true,
+   "verified_at": "2026-12-12T19:20:32+00:00",
+   "kaggle": "ml-spark-x2-6-4b-0e2303"
+  },
+  {
+   "id": "Zyphra/ZAYA1.5-8B-Diffusion-GGUF",
+   "repo": "Zyphra/ZAYA1.5-8B-Diffusion-GGUF",
+   "file": "Zaya1.5-8B-Diffusion-Q4_K_M.gguf",
+   "bytes": 5614457952,
+   "sha256": "bc3200b06c84314d1cf08e03df7cd632cadee3c78572664b96a755ec3c87e0e1",
+   "params": 8840069624,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 30.0,
+   "format_ok": true,
+   "verified_at": "2026-12-12T19:22:56+00:00",
+   "kaggle": "ml-zaya1-5-8b-diffusion-ddb99d"
+  },
+  {
+   "id": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+   "repo": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+   "file": "gemma4-v2-Q4_K_M.gguf",
+   "bytes": 7381381664,
+   "sha256": "0b9506cab36f7f818e34f9c0f5a3d6568d0b37100f3a3e1092e2eec3c4c96791",
+   "params": 11907350576,
+   "vlm": false,
+   "load_s": 42.3,
+   "tps": 5.1,
+   "format_ok": true,
+   "verified_at": "2026-12-12T19:27:59+00:00",
+   "kaggle": "ml-gemma-4-12b-agentic-fable5-composer2-5-38846b"
+  },
+  {
+   "id": "Mincofficial/Minico-M2-1.7B-GGUF",
+   "repo": "Mincofficial/Minico-M2-1.7B-GGUF",
+   "file": "Minico-M2-1.7B-Q4_K_M.gguf",
+   "bytes": 1099628576,
+   "sha256": "af08c459099d2cd27863e2f4596967e513a4142d95341e44329b300513a37546",
+   "params": 1728801600,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 13.7,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:20:49+00:00",
+   "kaggle": "ml-minico-m2-1-7b-5920be"
+  },
+  {
+   "id": "jialinyyzz/humanizer",
+   "repo": "jialinyyzz/humanizer",
+   "file": "humanizer-12b-Q4_K_M.gguf",
+   "bytes": 7625160864,
+   "sha256": "2229574dec5178629575ee4a153dfee7d9e924ab997d0ad9d2ac622b67e44834",
+   "params": 11907350576,
+   "vlm": false,
+   "load_s": 10.0,
+   "tps": 2.0,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:24:21+00:00",
+   "kaggle": "ml-humanizer-b67f7a"
+  },
+  {
+   "id": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+   "repo": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+   "file": "Qwen3.5-4B-GLB-3D-Coder-Q4_K_M.gguf",
+   "bytes": 2708804128,
+   "sha256": "3907128f3d98bbe33a38b554766aa79be5d989793836824293f713f57f34bc22",
+   "params": 4205751296,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 5.4,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:31:41+00:00",
+   "kaggle": "ml-qwen3-5-4b-glb-3d-coder-57190f",
+   "special": [
+    "3d"
+   ]
+  },
+  {
+   "id": "Qwen/Qwen3-8B-GGUF",
+   "repo": "Qwen/Qwen3-8B-GGUF",
+   "file": "Qwen3-8B-Q4_K_M.gguf",
+   "bytes": 5027783488,
+   "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+   "params": 8190735360,
+   "vlm": false,
+   "load_s": 8.1,
+   "tps": 3.4,
+   "format_ok": true,
+   "verified_at": "2026-12-13T19:35:20+00:00",
+   "kaggle": "ml-qwen3-8b-ffef61"
+  },
+  {
+   "id": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+   "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+   "bytes": 1117320736,
+   "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+   "params": 1777088000,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 36.2,
+   "format_ok": true,
+   "verified_at": "2026-12-14T19:40:50+00:00",
+   "kaggle": "ml-qwen2-5-1-5b-instruct-ab7243"
+  },
+  {
+   "id": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+   "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+   "file": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
+   "bytes": 4683073536,
+   "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+   "params": 7615616512,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 9.1,
+   "format_ok": true,
+   "verified_at": "2026-12-14T19:46:02+00:00",
+   "kaggle": "ml-qwen2-5-coder-7b-instruct-fd6a4f"
+  },
+  {
+   "id": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+   "repo": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+   "file": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+   "bytes": 1117320768,
+   "sha256": "cc324af070c2ecbfd324a30884d2f951a7ff756aba85cb811a6ec436933bb046",
+   "params": 1777088000,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 26.4,
+   "format_ok": true,
+   "verified_at": "2026-12-15T19:20:34+00:00",
+   "kaggle": "ml-qwen2-5-coder-1-5b-instruct-85f8d9"
+  },
+  {
+   "id": "Qwen/Qwen3-4B-GGUF",
+   "repo": "Qwen/Qwen3-4B-GGUF",
+   "file": "Qwen3-4B-Q4_K_M.gguf",
+   "bytes": 2497280256,
+   "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+   "params": 4022468096,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 12.3,
+   "format_ok": true,
+   "verified_at": "2026-12-15T19:22:04+00:00",
+   "kaggle": "ml-qwen3-4b-e7ca61"
+  },
+  {
+   "id": "ngquocvinh/Nanbeige4.3-3B-GGUF",
+   "repo": "ngquocvinh/Nanbeige4.3-3B-GGUF",
+   "file": "Nanbeige4.3-3B-Q4_K_M.gguf",
+   "bytes": 2574807968,
+   "sha256": "70acf1dd3690e231c874eab0ad8b76857be28fe91790c12031a50969b76e12b8",
+   "params": 4169800704,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 7.4,
+   "format_ok": true,
+   "verified_at": "2026-12-15T19:25:46+00:00",
+   "kaggle": "ml-nanbeige4-3-3b-3837f7"
+  },
+  {
+   "id": "ornith-ai/Ornith-1.0-9B-GGUF",
+   "repo": "ornith-ai/Ornith-1.0-9B-GGUF",
+   "file": "ornith-1.0-9b-Q4_K_M.gguf",
+   "bytes": 5629108704,
+   "sha256": "5720d1f671b4996481274fffe01868c3c36e87c135cc8538471cc7bd6087b106",
+   "params": 8953803264,
+   "vlm": false,
+   "load_s": 6.0,
+   "tps": 6.2,
+   "format_ok": true,
+   "verified_at": "2026-12-15T19:28:29+00:00",
+   "kaggle": "ml-ornith-1-0-9b-8584f2"
+  },
+  {
+   "id": "bartowski/NuExtract-v1.5-GGUF",
+   "repo": "bartowski/NuExtract-v1.5-GGUF",
+   "file": "NuExtract-v1.5-Q4_K_M.gguf",
+   "bytes": 2393232800,
+   "sha256": "0db8d385745db71a5760feefa81dc1e99b38e3d243d0a5cced12a499e0ec6457",
+   "vlm": false,
+   "params": 3821079648,
+   "special": [
+    "json"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "bartowski/llama-3-sqlcoder-8b-GGUF",
+   "repo": "bartowski/llama-3-sqlcoder-8b-GGUF",
+   "file": "llama-3-sqlcoder-8b-Q4_K_M.gguf",
+   "bytes": 4920734240,
+   "sha256": "cadc00d5e1e8aa11b5650ba9faad9eb976d864f40fbfb071a6b6a8b2d90060a4",
+   "vlm": false,
+   "params": 8030261248,
+   "special": [
+    "sql"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "Salesforce/xLAM-2-3b-fc-r-gguf",
+   "repo": "Salesforce/xLAM-2-3b-fc-r-gguf",
+   "file": "xLAM-2-3B-fc-r-Q4_K_M.gguf",
+   "bytes": 1929902656,
+   "sha256": "bd1a0480eadf5eddced7159e4b7aa68cc3cb47715d7410c99d3b4c485e47ae43",
+   "vlm": false,
+   "params": 3085938688,
+   "special": [
+    "tool"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "mradermacher/watt-tool-8B-GGUF",
+   "repo": "mradermacher/watt-tool-8B-GGUF",
+   "file": "watt-tool-8B.Q4_K_M.gguf",
+   "bytes": 4920735648,
+   "sha256": "33706b165cd6777e29fdcd777ba1e09bd3b2006b428014e1bad17df3902ec1e7",
+   "vlm": false,
+   "params": 8030261312,
+   "special": [
+    "tool"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
+   "repo": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
+   "file": "foundation-sec-1.1-8b-instruct-q4_k_m.gguf",
+   "bytes": 4920780160,
+   "sha256": "5813d725b38f0da1eac34486e44b70b0f728c2e2881c96873def69e76f8421ed",
+   "vlm": false,
+   "params": 8030326848,
+   "special": [
+    "sec"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF",
+   "repo": "segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF",
+   "file": "Lily-7B-Instruct-v0.2.Q4_K_M.gguf",
+   "bytes": 4368439552,
+   "sha256": "7a65855a499f4cb41ccfbca00df3022884beaa6be74c3067eb5e0ee9206ceb29",
+   "vlm": false,
+   "params": 7241732096,
+   "special": [
+    "sec"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "second-state/Osmosis-Structure-0.6B-GGUF",
+   "repo": "second-state/Osmosis-Structure-0.6B-GGUF",
+   "file": "Osmosis-Structure-0.6B-Q8_0.gguf",
+   "bytes": 639442560,
+   "sha256": "c7e1c73972a51e898989862bdac91b236b922f5165e0ce81b6397f00d52e938e",
+   "vlm": false,
+   "params": 596049920,
+   "special": [
+    "json"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "ggml-org/DeepSeek-OCR-GGUF",
+   "repo": "ggml-org/DeepSeek-OCR-GGUF",
+   "file": "DeepSeek-OCR-Q8_0.gguf",
+   "bytes": 3126139712,
+   "sha256": "81ede3e256230707dccf7fa052570c3a939d57db99de655f43cbb1a830d14d92",
+   "mmproj": "mmproj-DeepSeek-OCR-Q8_0.gguf",
+   "mmproj_bytes": 447856768,
+   "mmproj_sha256": "786c9b5159898de3d1d94a102836df559fed0bcf09f41a32f62c3219b0e278e0",
+   "vlm": true,
+   "params": 2934734080,
+   "special": [
+    "ocr"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "ccore/Qwen3.5-4B-3D-Coder",
+   "repo": "ccore/Qwen3.5-4B-3D-Coder",
+   "file": "Qwen3.5-4B-3D-Coder-Q4_K_M.gguf",
+   "bytes": 2708804096,
+   "sha256": "32c37c83d3ca055d30aefa679f1a1670d3e2eb889ee7cc805792d53f219cfae8",
+   "mmproj": "mmproj-Qwen3.5-4B-BF16.gguf",
+   "mmproj_bytes": 675568768,
+   "mmproj_sha256": "ae08d9d7eceb8f2d0672d61b5e6aa78b611f2942b55ed71d21414980cc454b91",
+   "vlm": true,
+   "params": 4205751296,
+   "special": [
+    "3d"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "yuvit-batra/qwen2.5-coder-7b-cadquery-gguf",
+   "repo": "yuvit-batra/qwen2.5-coder-7b-cadquery-gguf",
+   "file": "qwen2.5-coder-7b-cadquery-Q4_K_M.gguf",
+   "bytes": 4683073984,
+   "sha256": "741e1d7fef506a2a07bf3de2f31492fdbcc9618fa6eac74834ec8749d9500292",
+   "vlm": false,
+   "params": 7615616512,
+   "special": [
+    "cad"
+   ],
+   "verified_at": null
+  },
+  {
+   "id": "leejet/FLUX.1-dev-gguf",
+   "repo": "leejet/FLUX.1-dev-gguf",
+   "file": "flux1-dev-q8_0.gguf",
+   "bytes": 12842640544,
+   "sha256": "f1a060bfcd0b5f57dbb0026ae123dc7ac3651972a9c3283e0e40026fb5fa6952",
+   "params": 12000000000,
+   "vlm": false,
+   "gpu": true,
+   "venue": "colab",
+   "big": true,
+   "image": {
+    "flag": "--diffusion-model",
+    "parts": [
+     {
+      "repo": "Comfy-Org/Lumina_Image_2.0_Repackaged",
+      "file": "split_files/vae/ae.safetensors",
+      "bytes": 335304388,
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+      "flag": "--vae"
+     },
+     {
+      "repo": "comfyanonymous/flux_text_encoders",
+      "file": "clip_l.safetensors",
+      "bytes": 246144152,
+      "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+      "flag": "--clip_l"
+     },
+     {
+      "repo": "comfyanonymous/flux_text_encoders",
+      "file": "t5xxl_fp8_e4m3fn.safetensors",
+      "bytes": 4893934904,
+      "sha256": "7d330da4816157540d6bb7838bf63a0f02f573fc48ca4d8de34bb0cbfd514f09",
+      "flag": "--t5xxl"
+     }
+    ],
+    "args": [
+     "--cfg-scale",
+     "1.0",
+     "--sampling-method",
+     "euler",
+     "--steps",
+     "20"
+    ]
+   },
+   "verified_at": null
+  },
+  {
+   "id": "unsloth/flux-3-image-klein-GGUF",
+   "repo": "unsloth/flux-3-image-klein-GGUF",
+   "file": "flux-3-image-klein-Q8_0.gguf",
+   "bytes": 6092755872,
+   "sha256": "af562de40a975439a0f55340221bf48c951e2fc5ad0e11df0bdd73c8091eefcf",
+   "params": 5600000000,
+   "vlm": false,
+   "gpu": true,
+   "venue": "colab",
+   "big": true,
+   "image": {
+    "flag": "--diffusion-model",
+    "parts": [
+     {
+      "repo": "Comfy-Org/flux2-dev",
+      "file": "split_files/vae/flux2-vae.safetensors",
+      "bytes": 336213556,
+      "sha256": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
+      "flag": "--vae"
+     },
+     {
+      "repo": "Qwen/Qwen3-VL-4B-Instruct-GGUF",
+      "file": "Qwen3VL-4B-Instruct-Q8_0.gguf",
+      "bytes": 4280406144,
+      "sha256": "054721f478bc5fa6beffb7f38eae575d45298f88cbb8d2f83ef675a727863eb1",
+      "flag": "--llm"
+     }
+    ],
+    "args": [
+     "--cfg-scale",
+     "1.0",
+     "--steps",
+     "16"
+    ]
+   },
+   "verified_at": null
+  },
+  {
+   "id": "second-state/stable-diffusion-3.5-large-GGUF",
+   "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+   "file": "sd3.5_large-Q8_0.gguf",
+   "bytes": 9114470368,
+   "sha256": "36a92671997f657f812fc651706886e46e444c0b8c16d505364b087671240526",
+   "params": 8100000000,
+   "vlm": false,
+   "gpu": true,
+   "venue": "colab",
+   "big": true,
+   "image": {
+    "flag": "--model",
+    "parts": [
+     {
+      "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+      "file": "clip_l.safetensors",
+      "bytes": 246144152,
+      "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+      "flag": "--clip_l"
+     },
+     {
+      "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+      "file": "clip_g.safetensors",
+      "bytes": 1389382176,
+      "sha256": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4",
+      "flag": "--clip_g"
+     },
+     {
+      "repo": "second-state/stable-diffusion-3.5-large-GGUF",
+      "file": "t5xxl-Q8_0.gguf",
+      "bytes": 5199794784,
+      "sha256": "fc07757bf7ad40eaf612acc7ed0c0a7ab71189979e0b8b4d14601017baca22de",
+      "flag": "--t5xxl"
+     }
+    ],
+    "args": [
+     "--cfg-scale",
+     "4.5",
+     "--sampling-method",
+     "euler",
+     "--steps",
+     "28"
+    ]
+   },
+   "verified_at": null
+  },
+  {
+   "id": "stabilityai/stable-diffusion-xl-base-1.0",
+   "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+   "file": "sd_xl_base_1.0.safetensors",
+   "bytes": 6938078334,
+   "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b",
+   "params": 3500000000,
+   "vlm": false,
+   "gpu": true,
+   "venue": "colab",
+   "big": true,
+   "image": {
+    "flag": "--model",
+    "parts": [
+     {
+      "repo": "madebyollin/sdxl-vae-fp16-fix",
+      "file": "sdxl_vae.safetensors",
+      "bytes": 334641162,
+      "sha256": "235745af8d86bf4a4c1b5b4f529868b37019a10f7c0b2e79ad0abca3a22bc6e1",
+      "flag": "--vae"
+     }
+    ],
+    "args": [
+     "--cfg-scale",
+     "6.0",
+     "--steps",
+     "30"
+    ]
+   },
+   "verified_at": null
+  },
+  {
+   "id": "gpustack/bge-m3-GGUF",
+   "repo": "gpustack/bge-m3-GGUF",
+   "file": "bge-m3-Q8_0.gguf",
+   "bytes": 634553760,
+   "sha256": "950f4a8e5e19477a6d3c26d2f162233c20002c601f75e4b002e3239997821167",
+   "vlm": false,
+   "params": 567754752,
+   "task": "embed",
+   "special": [],
+   "verified_at": null,
+   "pooling": "cls"
+  },
+  {
+   "id": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+   "repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+   "file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+   "bytes": 639150592,
+   "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+   "vlm": false,
+   "params": 600000000,
+   "task": "embed",
+   "special": [],
+   "verified_at": null,
+   "pooling": "last",
+   "instruct": true
+  },
+  {
+   "id": "Qwen/Qwen3-Embedding-4B-GGUF",
+   "repo": "Qwen/Qwen3-Embedding-4B-GGUF",
+   "file": "Qwen3-Embedding-4B-Q8_0.gguf",
+   "bytes": 4279660224,
+   "sha256": "b60ae5ce2dd6a0b77f82cadf21def1f310a3e10cde380ad0081b07a9d416949d",
+   "vlm": false,
+   "params": 4000000000,
+   "task": "embed",
+   "special": [],
+   "verified_at": null,
+   "pooling": "last",
+   "instruct": true
+  },
+  {
+   "id": "Qwen/Qwen3-Embedding-8B-GGUF",
+   "repo": "Qwen/Qwen3-Embedding-8B-GGUF",
+   "file": "Qwen3-Embedding-8B-Q8_0.gguf",
+   "bytes": 8047105824,
+   "sha256": "d20ddc71e8a5c4344f2343481e242233a997dc5eaff442427a945836c97b4deb",
+   "vlm": false,
+   "params": 8000000000,
+   "task": "embed",
+   "special": [],
+   "verified_at": null,
+   "pooling": "last",
+   "instruct": true
+  },
+  {
+   "id": "gpustack/bge-reranker-v2-m3-GGUF",
+   "repo": "gpustack/bge-reranker-v2-m3-GGUF",
+   "file": "bge-reranker-v2-m3-Q8_0.gguf",
+   "bytes": 635676416,
+   "sha256": "a43c7c9b11a4c1517e5bf95151960e1621d1b72f7a493364b01e386cf1aaa1d3",
+   "vlm": false,
+   "params": 567755777,
+   "task": "rerank",
+   "special": [],
+   "verified_at": null
+  },
+  {
+   "id": "ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF",
+   "repo": "ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF",
+   "file": "qwen3-reranker-0.6b-q8_0.gguf",
+   "bytes": 639153184,
+   "sha256": "22c9979ce4fbcdc5acdc310c6641c32797eff1aa980b8f7a2db8a8ea23429a48",
+   "vlm": false,
+   "params": 600000000,
+   "task": "rerank",
+   "special": [],
+   "verified_at": null
+  },
+  {
+   "id": "Voodisss/Qwen3-Reranker-4B-GGUF-llama_cpp",
+   "repo": "Voodisss/Qwen3-Reranker-4B-GGUF-llama_cpp",
+   "file": "Qwen3-Reranker-4B.Q8_0.gguf",
+   "bytes": 4279678912,
+   "sha256": "102ac400d68f02877c2fdfecf0732872652298448352b6faf28ec7f8dca8c913",
+   "vlm": false,
+   "params": 4000000000,
+   "task": "rerank",
+   "special": [],
+   "verified_at": null
+  },
+  {
+   "id": "Voodisss/Qwen3-Reranker-8B-GGUF-llama_cpp",
+   "repo": "Voodisss/Qwen3-Reranker-8B-GGUF-llama_cpp",
+   "file": "Qwen3-Reranker-8B.Q8_0.gguf",
+   "bytes": 8047134304,
+   "sha256": "13815d68c755c6293161a9aebc986976af90b35a7c9ffd2e074e58d28ddfe4ae",
+   "vlm": false,
+   "params": 8000000000,
+   "task": "rerank",
+   "special": [],
+   "verified_at": null
+  }
+ ],
+ "updated_at": "2026-12-15T19:31:38+00:00"
 }
