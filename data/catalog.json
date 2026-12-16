@@ -580,7 +580,8 @@
    "special": [
     "json"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "kaggle": "ml-nuextract-v1-5-938919"
   },
   {
    "id": "bartowski/llama-3-sqlcoder-8b-GGUF",
@@ -593,7 +594,8 @@
    "special": [
     "sql"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "kaggle": "ml-llama-3-sqlcoder-8b-f3822d"
   },
   {
    "id": "Salesforce/xLAM-2-3b-fc-r-gguf",
@@ -606,7 +608,8 @@
    "special": [
     "tool"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "kaggle": "ml-xlam-2-3b-fc-r-28fd20"
   },
   {
    "id": "mradermacher/watt-tool-8B-GGUF",
@@ -619,7 +622,8 @@
    "special": [
     "tool"
    ],
-   "verified_at": null
+   "verified_at": null,
+   "kaggle": "ml-watt-tool-8b-5c49ca"
   },
   {
    "id": "fdtn-ai/Foundation-Sec-1.1-8B-Instruct-Q4_K_M-GGUF",
@@ -972,7 +976,60 @@
    "task": "rerank",
    "special": [],
    "verified_at": null
+  },
+  {
+   "id": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
+   "repo": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
+   "file": "gemma4-coding-Q4_K_M.gguf",
+   "bytes": 7381381664,
+   "sha256": "1fe90b72e105d7bc71650aa59883edece3e84751af489075217a7ae717b1fe8d",
+   "params": 11907350576,
+   "vlm": false,
+   "load_s": 8.0,
+   "tps": 3.3,
+   "format_ok": true,
+   "verified_at": "2026-12-16T19:28:14+00:00"
+  },
+  {
+   "id": "XHToken/Spark-X2.6-1.7B-GGUF",
+   "repo": "XHToken/Spark-X2.6-1.7B-GGUF",
+   "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+   "bytes": 1768720512,
+   "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+   "params": 1976092672,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 19.4,
+   "format_ok": true,
+   "verified_at": "2026-12-16T19:30:49+00:00"
+  },
+  {
+   "id": "OsaurusAI/Diplodocus-preview-GGUF",
+   "repo": "OsaurusAI/Diplodocus-preview-GGUF",
+   "file": "Diplodocus-preview-Q4_K_M.gguf",
+   "bytes": 6327738208,
+   "sha256": "32c4d81cacb4af48c61e852e8bca2d974548900aca337088c14c2869e15311e4",
+   "params": 8999178240,
+   "vlm": false,
+   "load_s": 6.0,
+   "tps": 4.8,
+   "format_ok": true,
+   "verified_at": "2026-12-16T19:37:14+00:00"
+  },
+  {
+   "id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+   "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+   "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "bytes": 491400032,
+   "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+   "params": 630167424,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 43.5,
+   "format_ok": true,
+   "verified_at": "2026-12-16T19:38:26+00:00",
+   "kaggle": "ml-qwen2-5-0-5b-instruct-cd9acf"
   }
  ],
- "updated_at": "2026-12-15T19:31:38+00:00"
+ "updated_at": "2026-12-16T19:39:00+00:00"
 }
