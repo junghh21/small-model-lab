@@ -1029,7 +1029,59 @@
    "format_ok": true,
    "verified_at": "2026-12-16T19:38:26+00:00",
    "kaggle": "ml-qwen2-5-0-5b-instruct-cd9acf"
+  },
+  {
+   "id": "Akahsizrr/voltron-1.4-mini-GGUF",
+   "repo": "Akahsizrr/voltron-1.4-mini-GGUF",
+   "file": "voltron-1.4-mini-Q4_K_M.gguf",
+   "bytes": 1247083840,
+   "sha256": "9ef7408c4b362cf51e25c8bec592a5246ad7d7d04f31e08dcd50b25e007b1f37",
+   "params": 1990945600,
+   "vlm": false,
+   "load_s": 2.1,
+   "tps": 27.8,
+   "format_ok": true,
+   "verified_at": "2026-12-17T19:24:04+00:00"
+  },
+  {
+   "id": "LiquidAI/LFM2.5-8B-A1B-GGUF",
+   "repo": "LiquidAI/LFM2.5-8B-A1B-GGUF",
+   "file": "LFM2.5-8B-A1B-Q4_K_M.gguf",
+   "bytes": 5155564768,
+   "sha256": "4923ec14f06b968b74d663e5949867d2d9c3bf13a20b8be1a9f9af39989b2bb0",
+   "params": 8467856832,
+   "vlm": false,
+   "load_s": 6.0,
+   "tps": 29.5,
+   "format_ok": true,
+   "verified_at": "2026-12-17T19:26:02+00:00"
+  },
+  {
+   "id": "ortexvortex/LFM3-1.7B-Agentic-Coding",
+   "repo": "ortexvortex/LFM3-1.7B-Agentic-Coding",
+   "file": "gguf/LFM3-1.7B-Agentic-Coding-Q8_0.gguf",
+   "bytes": 2124765792,
+   "sha256": "fe573f63a3050e3df4d21c774570c0264bfb9ea61792eede24e818c48e0d6d88",
+   "params": 1990945600,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 17.9,
+   "format_ok": true,
+   "verified_at": "2026-12-17T19:27:24+00:00"
+  },
+  {
+   "id": "empero-ai/Qwen3.8-4B-Distill-GGUF",
+   "repo": "empero-ai/Qwen3.8-4B-Distill-GGUF",
+   "file": "Qwen3.8-4B-Q4_K_M.gguf",
+   "bytes": 2783446304,
+   "sha256": "dec96e8cf2e11b613bb46513dec485377f9ca5a351e71712ee0e244f287c6790",
+   "params": 4326350848,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 11.6,
+   "format_ok": true,
+   "verified_at": "2026-12-17T19:28:25+00:00"
   }
  ],
- "updated_at": "2026-12-16T19:39:00+00:00"
+ "updated_at": "2026-12-17T19:29:01+00:00"
 }

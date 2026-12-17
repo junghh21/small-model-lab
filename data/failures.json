@@ -100,10 +100,18 @@
   "error": "617 E srv    load_model: failed to create_context with model '/home/runner/lab-models/aj9o9__Nanbeige4.3-3B-Dflash2-GGUF__Nanbeige4.3-3B-Dflash2-Q4_K_M.gguf'\n0.00.663.626 I srv    operator(): operator(): cleaning up before exit...\n0.00.664.007 E srv  server_run_i: exiting due to model loading error\n"
  },
  "LiquidAI/LFM3-VL-2B-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "LiquidAI/d1-2B-GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "169Pi/Alpie_Seed_GGUF": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "unsloth/Qwen3-VL-8B-Instruct-GGUF": {
   "count": 1,
   "error": "module 'bench' has no attribute 'shapes'"
  }
