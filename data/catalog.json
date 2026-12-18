@@ -1081,7 +1081,59 @@
    "tps": 11.6,
    "format_ok": true,
    "verified_at": "2026-12-17T19:28:25+00:00"
+  },
+  {
+   "id": "HuggingFaceSwarms/SmolSwarm-9B-GGUF",
+   "repo": "HuggingFaceSwarms/SmolSwarm-9B-GGUF",
+   "file": "SmolSwarm-9B-Q4_K_M.gguf",
+   "bytes": 5680522464,
+   "sha256": "325e01002d8832098c6ef927afe2831ef1dc217112c166993389a0975ed84a10",
+   "params": 8953803264,
+   "vlm": false,
+   "load_s": 6.0,
+   "tps": 4.7,
+   "format_ok": true,
+   "verified_at": "2026-12-18T19:28:04+00:00"
+  },
+  {
+   "id": "yousefrol/SAWWAH-4B",
+   "repo": "yousefrol/SAWWAH-4B",
+   "file": "SAWWAH-4B-Q4_K_M.gguf",
+   "bytes": 2741242656,
+   "sha256": "0e700e1c56a3486da0adb8f11ea689194583c10458b1259504daa61b38723b63",
+   "params": 4205751296,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 8.3,
+   "format_ok": true,
+   "verified_at": "2026-12-18T19:30:34+00:00"
+  },
+  {
+   "id": "AtomicChat/Nanbeige4.3-3B-GGUF",
+   "repo": "AtomicChat/Nanbeige4.3-3B-GGUF",
+   "file": "Nanbeige4.3-3B-AD-Q4_K_M.gguf",
+   "bytes": 2740941984,
+   "sha256": "c26675f8becf3f7c9880fefbe351e0122ad1c736871990e04b833943a860cbe3",
+   "params": 4169800704,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 5.3,
+   "format_ok": false,
+   "verified_at": "2026-12-18T19:32:33+00:00"
+  },
+  {
+   "id": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF",
+   "repo": "bartowski/LiquidAI_LFM2.5-1.2B-Instruct-GGUF",
+   "file": "LiquidAI_LFM2.5-1.2B-Instruct-Q4_K_M.gguf",
+   "bytes": 730895712,
+   "sha256": "baaf531531f397456e46b89554fd66f30ec84b57d5b0cfd6365785cd3db12a97",
+   "params": 1170340608,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 31.5,
+   "format_ok": true,
+   "verified_at": "2026-12-18T19:33:24+00:00"
   }
  ],
- "updated_at": "2026-12-17T19:29:01+00:00"
+ "updated_at": "2026-12-18T19:33:40+00:00"
 }

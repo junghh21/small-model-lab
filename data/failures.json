@@ -104,11 +104,11 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "LiquidAI/d1-2B-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "169Pi/Alpie_Seed_GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "unsloth/Qwen3-VL-8B-Instruct-GGUF": {
