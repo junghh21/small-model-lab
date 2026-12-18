@@ -1,0 +1,16 @@
+name: model-ortexvortex-lfm3-1-7b-agentic-coding
+run-name: model-ortexvortex-lfm3-1-7b-agentic-coding ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-ortexvortex-lfm3-1-7b-agentic-coding]
+permissions:
+  contents: read
+concurrency:
+  group: lab-ortexvortex-lfm3-1-7b-agentic-coding-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "ortexvortex/LFM3-1.7B-Agentic-Coding"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
