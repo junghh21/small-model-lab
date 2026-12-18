@@ -1,0 +1,16 @@
+name: model-akahsizrr-voltron-1-4-mini-gguf
+run-name: model-akahsizrr-voltron-1-4-mini-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-akahsizrr-voltron-1-4-mini-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-akahsizrr-voltron-1-4-mini-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "Akahsizrr/voltron-1.4-mini-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
