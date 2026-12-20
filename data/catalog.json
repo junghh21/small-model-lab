@@ -1185,7 +1185,59 @@
    "tps": 7.7,
    "format_ok": true,
    "verified_at": "2026-12-19T19:33:09+00:00"
+  },
+  {
+   "id": "WarCollarIndustries/Nanbeige4.3-3B-Chiseled-GGUF",
+   "repo": "WarCollarIndustries/Nanbeige4.3-3B-Chiseled-GGUF",
+   "file": "Nanbeige4.3-3B-Chiseled-Q8_0.gguf",
+   "bytes": 4434787296,
+   "sha256": "866f2053dd8178ff32bef7bcfc46212f1530760d1873c5c17ddc92926dd685ac",
+   "params": 4169800704,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 4.5,
+   "format_ok": true,
+   "verified_at": "2026-12-20T19:22:19+00:00"
+  },
+  {
+   "id": "unsloth/Ornith-1.0-9B-GGUF",
+   "repo": "unsloth/Ornith-1.0-9B-GGUF",
+   "file": "Ornith-1.0-9B-Q4_K_M.gguf",
+   "bytes": 5701067872,
+   "sha256": "641675b356a4463677a02a0d703f7b571b39f0b747fbd270b379c848edc29e84",
+   "params": 8953803264,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 6.7,
+   "format_ok": true,
+   "verified_at": "2026-12-20T19:24:16+00:00"
+  },
+  {
+   "id": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+   "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+   "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+   "bytes": 2104932768,
+   "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+   "params": 3397103616,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 17.6,
+   "format_ok": true,
+   "verified_at": "2026-12-20T19:25:13+00:00"
+  },
+  {
+   "id": "unsloth/Phi-4-mini-instruct-GGUF",
+   "repo": "unsloth/Phi-4-mini-instruct-GGUF",
+   "file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+   "bytes": 2491874272,
+   "sha256": "88c00229914083cd112853aab84ed51b87bdf6b9ce42f532d8c85c7c63b1730a",
+   "params": 3836021856,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 13.0,
+   "format_ok": true,
+   "verified_at": "2026-12-20T19:26:04+00:00"
   }
  ],
- "updated_at": "2026-12-19T19:34:14+00:00"
+ "updated_at": "2026-12-20T19:26:30+00:00"
 }
