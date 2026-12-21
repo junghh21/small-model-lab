@@ -118,5 +118,9 @@
  "bartowski/Qwen_Qwen3.5-4B-GGUF": {
   "count": 1,
   "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "LiquidAI/LFM3-1.7B-DFlash2-GGUF": {
+  "count": 1,
+  "error": "00.498.093 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DFlash2-GGUF__LFM3-1.7B-DFlash2-Q4_K_M.gguf'\n0.00.498.099 I srv    operator(): operator(): cleaning up before exit...\n0.00.498.410 E srv  server_run_i: exiting due to model loading error\n"
  }
 }

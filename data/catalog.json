@@ -1237,7 +1237,59 @@
    "tps": 13.0,
    "format_ok": true,
    "verified_at": "2026-12-20T19:26:04+00:00"
+  },
+  {
+   "id": "AlicanKiraz0/HaloMG-E4B-GGUF-Q8_0",
+   "repo": "AlicanKiraz0/HaloMG-E4B-GGUF-Q8_0",
+   "file": "NVIDIA-Nemotron-3.5-Bolt-E4B-CyberSec-16K-Q8_0.gguf",
+   "bytes": 7946924256,
+   "sha256": "a6f971877771b476efd2ecd9260ffbf116a2e17b0e410c99c350a2ccd1c2ec91",
+   "params": 7463013674,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 6.1,
+   "format_ok": true,
+   "verified_at": "2026-12-21T19:23:46+00:00"
+  },
+  {
+   "id": "abenzerps/Spark-X2.5-4B-GGUF",
+   "repo": "abenzerps/Spark-X2.5-4B-GGUF",
+   "file": "Spark-X2.5-4B-Q4_K_M.gguf",
+   "bytes": 2600223552,
+   "sha256": "7934660bfc5b9bf04be0a0ac6179a1d16e1d4331b448857c86b8b2801b3ef72c",
+   "params": 4112079360,
+   "vlm": false,
+   "load_s": 4.1,
+   "tps": 12.0,
+   "format_ok": true,
+   "verified_at": "2026-12-21T19:25:58+00:00"
+  },
+  {
+   "id": "unsloth/Qwen3-0.6B-GGUF",
+   "repo": "unsloth/Qwen3-0.6B-GGUF",
+   "file": "Qwen3-0.6B-Q4_K_M.gguf",
+   "bytes": 396705472,
+   "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+   "params": 596049920,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 55.0,
+   "format_ok": true,
+   "verified_at": "2026-12-21T19:26:34+00:00"
+  },
+  {
+   "id": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+   "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+   "file": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+   "bytes": 4920739232,
+   "sha256": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+   "params": 8030261312,
+   "vlm": false,
+   "load_s": 6.0,
+   "tps": 7.2,
+   "format_ok": true,
+   "verified_at": "2026-12-21T19:27:21+00:00"
   }
  ],
- "updated_at": "2026-12-20T19:26:30+00:00"
+ "updated_at": "2026-12-21T19:28:11+00:00"
 }
