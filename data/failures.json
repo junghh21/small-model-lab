@@ -120,7 +120,15 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "LiquidAI/LFM3-1.7B-DFlash2-GGUF": {
+  "count": 2,
+  "error": "00.576.546 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DFlash2-GGUF__LFM3-1.7B-DFlash2-Q4_K_M.gguf'\n0.00.576.555 I srv    operator(): operator(): cleaning up before exit...\n0.00.576.909 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "LiquidAI/LFM3-1.7B-DSpark-GGUF": {
   "count": 1,
-  "error": "00.498.093 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DFlash2-GGUF__LFM3-1.7B-DFlash2-Q4_K_M.gguf'\n0.00.498.099 I srv    operator(): operator(): cleaning up before exit...\n0.00.498.410 E srv  server_run_i: exiting due to model loading error\n"
+  "error": "0.00.604.419 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DSpark-GGUF__LFM3-1.7B-DSpark-Q4_K_M.gguf'\n0.00.604.434 I srv    operator(): operator(): cleaning up before exit...\n0.00.604.769 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "DenizDius/Bilge-9B-Talimat-GGUF": {
+  "count": 1,
+  "error": "Q4_K_M.gguf'\n0.00.153.582 E srv    load_model: failed to load model, '/home/runner/lab-models/DenizDius__Bilge-9B-Talimat-GGUF__Bilge-9B-Talimat-Q4_K_M.gguf'\n0.00.153.602 I srv    operator(): operator(): cleaning up before exit...\n0.00.154.332 E srv  server_run_i: exiting due to model loading error\n"
  }
 }
