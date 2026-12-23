@@ -1,0 +1,16 @@
+name: model-bartowski-qwen2-5-7b-instruct-gguf
+run-name: model-bartowski-qwen2-5-7b-instruct-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-bartowski-qwen2-5-7b-instruct-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-bartowski-qwen2-5-7b-instruct-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "bartowski/Qwen2.5-7B-Instruct-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
