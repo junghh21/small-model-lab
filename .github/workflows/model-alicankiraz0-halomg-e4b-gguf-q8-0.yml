@@ -1,0 +1,16 @@
+name: model-alicankiraz0-halomg-e4b-gguf-q8-0
+run-name: model-alicankiraz0-halomg-e4b-gguf-q8-0 ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-alicankiraz0-halomg-e4b-gguf-q8-0]
+permissions:
+  contents: read
+concurrency:
+  group: lab-alicankiraz0-halomg-e4b-gguf-q8-0-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "AlicanKiraz0/HaloMG-E4B-GGUF-Q8_0"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
