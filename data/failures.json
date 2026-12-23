@@ -124,11 +124,19 @@
   "error": "00.576.546 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DFlash2-GGUF__LFM3-1.7B-DFlash2-Q4_K_M.gguf'\n0.00.576.555 I srv    operator(): operator(): cleaning up before exit...\n0.00.576.909 E srv  server_run_i: exiting due to model loading error\n"
  },
  "LiquidAI/LFM3-1.7B-DSpark-GGUF": {
-  "count": 1,
-  "error": "0.00.604.419 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DSpark-GGUF__LFM3-1.7B-DSpark-Q4_K_M.gguf'\n0.00.604.434 I srv    operator(): operator(): cleaning up before exit...\n0.00.604.769 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": "0.00.831.560 E srv    load_model: failed to create_context with model '/home/runner/lab-models/LiquidAI__LFM3-1.7B-DSpark-GGUF__LFM3-1.7B-DSpark-Q4_K_M.gguf'\n0.00.831.572 I srv    operator(): operator(): cleaning up before exit...\n0.00.832.036 E srv  server_run_i: exiting due to model loading error\n"
  },
  "DenizDius/Bilge-9B-Talimat-GGUF": {
+  "count": 2,
+  "error": "Q4_K_M.gguf'\n0.00.194.977 E srv    load_model: failed to load model, '/home/runner/lab-models/DenizDius__Bilge-9B-Talimat-GGUF__Bilge-9B-Talimat-Q4_K_M.gguf'\n0.00.195.002 I srv    operator(): operator(): cleaning up before exit...\n0.00.195.427 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "Eas00000n/RepressedMouse": {
   "count": 1,
-  "error": "Q4_K_M.gguf'\n0.00.153.582 E srv    load_model: failed to load model, '/home/runner/lab-models/DenizDius__Bilge-9B-Talimat-GGUF__Bilge-9B-Talimat-Q4_K_M.gguf'\n0.00.153.602 I srv    operator(): operator(): cleaning up before exit...\n0.00.154.332 E srv  server_run_i: exiting due to model loading error\n"
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "deegoo/echo-vision-1": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
  }
 }
