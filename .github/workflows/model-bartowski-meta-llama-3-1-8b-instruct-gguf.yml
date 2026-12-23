@@ -1,0 +1,16 @@
+name: model-bartowski-meta-llama-3-1-8b-instruct-gguf
+run-name: model-bartowski-meta-llama-3-1-8b-instruct-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-bartowski-meta-llama-3-1-8b-instruct-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-bartowski-meta-llama-3-1-8b-instruct-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
