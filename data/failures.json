@@ -132,11 +132,23 @@
   "error": "Q4_K_M.gguf'\n0.00.194.977 E srv    load_model: failed to load model, '/home/runner/lab-models/DenizDius__Bilge-9B-Talimat-GGUF__Bilge-9B-Talimat-Q4_K_M.gguf'\n0.00.195.002 I srv    operator(): operator(): cleaning up before exit...\n0.00.195.427 E srv  server_run_i: exiting due to model loading error\n"
  },
  "Eas00000n/RepressedMouse": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "deegoo/echo-vision-1": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "maternion/Nemotron-Labs-Dory2.0-4B-GGUF": {
+  "count": 1,
+  "error": "30 E srv    load_model: failed to load model, '/home/runner/lab-models/maternion__Nemotron-Labs-Dory2.0-4B-GGUF__NVIDIA-Nemotron-Labs-Dory2.0-4B-Q4_K_M.gguf'\n0.00.407.950 I srv    operator(): operator(): cleaning up before exit...\n0.00.408.282 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "niruai/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+  "count": 1,
+  "error": ".gguf'\n0.00.088.623 E srv    load_model: failed to load model, '/home/runner/lab-models/niruai__NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF__Dory2.0-4B-Q4_K_M.gguf'\n0.00.088.642 I srv    operator(): operator(): cleaning up before exit...\n0.00.088.920 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "Me-Daniel/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": {
+  "count": 1,
+  "error": "  load_model: failed to load model, '/home/runner/lab-models/Me-Daniel__NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF__Nemotron-Labs-Dory2.0-4B-2.7G-DMix-Q4_K_M.gguf'\n0.00.089.708 I srv    operator(): operator(): cleaning up before exit...\n0.00.090.091 E srv  server_run_i: exiting due to model loading error\n"
  }
 }
