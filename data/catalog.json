@@ -1315,7 +1315,46 @@
    "tps": 11.5,
    "format_ok": true,
    "verified_at": "2026-12-24T19:22:53+00:00"
+  },
+  {
+   "id": "backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+   "repo": "backbox-labs/BackBox-LLM-1.0-9B-GGUF",
+   "file": "BackBox-LLM-1.0-9B-Q4_K_M.gguf",
+   "bytes": 5681010496,
+   "sha256": "ed597263dacf1ff2bd1371f7c5c18b90b6b0039e6d985579f363010a3513a1f7",
+   "params": 8953803264,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 7.8,
+   "format_ok": true,
+   "verified_at": "2026-12-25T19:23:06+00:00"
+  },
+  {
+   "id": "offbeatport/merry-christmas-0.6b",
+   "repo": "offbeatport/merry-christmas-0.6b",
+   "file": "merry-christmas-0.6b-Q8_0.gguf",
+   "bytes": 639446720,
+   "sha256": "3368f74a69171b210f10a2e785f1f5a522ce484d729932c67ad413320a04ed38",
+   "params": 596049920,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 45.4,
+   "format_ok": true,
+   "verified_at": "2026-12-25T19:24:11+00:00"
+  },
+  {
+   "id": "llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+   "repo": "llm-jp/llm-jp-4.2-8b-thinking-GGUF",
+   "file": "llm-jp-4.2-8b-thinking-Q4_K_M.gguf",
+   "bytes": 5499921408,
+   "sha256": "4eed346a5cea7985be814051375852179cfc7f4afbb1ebf5eb30ecea2df6a6ef",
+   "params": 8590200832,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 7.1,
+   "format_ok": true,
+   "verified_at": "2026-12-25T19:25:47+00:00"
   }
  ],
- "updated_at": "2026-12-24T19:24:33+00:00"
+ "updated_at": "2026-12-25T19:26:59+00:00"
 }
