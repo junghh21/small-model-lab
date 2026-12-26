@@ -152,7 +152,11 @@
   "error": "  load_model: failed to load model, '/home/runner/lab-models/Me-Daniel__NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF__Nemotron-Labs-Dory2.0-4B-2.7G-DMix-Q4_K_M.gguf'\n0.00.079.669 I srv    operator(): operator(): cleaning up before exit...\n0.00.079.949 E srv  server_run_i: exiting due to model loading error\n"
  },
  "empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "strata-engine/Hy4.1-Flash-Strata": {
+  "count": 1,
+  "error": "Q8_0.gguf'\n0.00.116.703 E srv    load_model: failed to load model, '/home/runner/lab-models/strata-engine__Hy4.1-Flash-Strata__Hy4.1-flash-DFly2.1-Q8_0.gguf'\n0.00.116.725 I srv    operator(): operator(): cleaning up before exit...\n0.00.117.046 E srv  server_run_i: exiting due to model loading error\n"
  }
 }
