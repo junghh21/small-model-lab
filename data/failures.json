@@ -112,7 +112,7 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "unsloth/Qwen3-VL-8B-Instruct-GGUF": {
-  "count": 1,
+  "count": 2,
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "bartowski/Qwen_Qwen3.5-4B-GGUF": {
@@ -156,7 +156,39 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "strata-engine/Hy4.1-Flash-Strata": {
+  "count": 2,
+  "error": "Q8_0.gguf'\n0.00.058.260 E srv    load_model: failed to load model, '/home/runner/lab-models/strata-engine__Hy4.1-Flash-Strata__Hy4.1-flash-DFly2.1-Q8_0.gguf'\n0.00.058.272 I srv    operator(): operator(): cleaning up before exit...\n0.00.058.506 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1": {
   "count": 1,
-  "error": "Q8_0.gguf'\n0.00.116.703 E srv    load_model: failed to load model, '/home/runner/lab-models/strata-engine__Hy4.1-Flash-Strata__Hy4.1-flash-DFly2.1-Q8_0.gguf'\n0.00.116.725 I srv    operator(): operator(): cleaning up before exit...\n0.00.117.046 E srv  server_run_i: exiting due to model loading error\n"
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF": {
+  "count": 1,
+  "error": "8_0.gguf'\n0.00.076.760 E srv    load_model: failed to load model, '/home/runner/lab-models/ISTA-DASLab__Hy4.1-flash-GSQ-RCO-GGUF__dfly-Hy4.1-flash-Q8_0.gguf'\n0.00.076.775 I srv    operator(): operator(): cleaning up before exit...\n0.00.077.055 E srv  server_run_i: exiting due to model loading error\n"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-9B-General-10in1": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-4B-General-10in1": {
+  "count": 1,
+  "error": "module 'bench' has no attribute 'shapes'"
+ },
+ "superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF": {
+  "count": 1,
+  "error": " failed to load model, '/home/runner/lab-models/superbolt-labs__NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF__NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf'\n0.00.086.631 I srv    operator(): operator(): cleaning up before exit...\n0.00.086.948 E srv  server_run_i: exiting due to model loading error\n"
  }
 }
