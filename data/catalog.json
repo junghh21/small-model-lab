@@ -1367,7 +1367,33 @@
    "tps": 20.0,
    "format_ok": true,
    "verified_at": "2026-12-26T19:28:56+00:00"
+  },
+  {
+   "id": "Mincofficial/Minico-M2.1-1.7B-GGUF",
+   "repo": "Mincofficial/Minico-M2.1-1.7B-GGUF",
+   "file": "Minico-M2.1-1.7B-Q4_K_M.gguf",
+   "bytes": 1099628736,
+   "sha256": "0e6f36d8107d553932ed56c4b5f8d045e5b0981dfc3f20b07569d136f04240db",
+   "params": 1728801600,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 28.6,
+   "format_ok": true,
+   "verified_at": "2026-12-28T19:32:05+00:00"
+  },
+  {
+   "id": "LiquidAI/LFM2.5-2.6B-GGUF",
+   "repo": "LiquidAI/LFM2.5-2.6B-GGUF",
+   "file": "LFM2.5-2.6B-Q4_K_M.gguf",
+   "bytes": 1674455040,
+   "sha256": "02a8b7e17487d326e46d68ce0ba24211e1b80a14c4cd0597fa73c1cd697f52ed",
+   "params": 2697198592,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 19.9,
+   "format_ok": true,
+   "verified_at": "2026-12-28T19:33:26+00:00"
   }
  ],
- "updated_at": "2026-12-27T19:29:16+00:00"
+ "updated_at": "2026-12-28T19:34:37+00:00"
 }
