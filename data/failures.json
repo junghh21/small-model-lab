@@ -188,7 +188,7 @@
   "error": "module 'bench' has no attribute 'shapes'"
  },
  "superbolt-labs/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF": {
-  "count": 1,
-  "error": " failed to load model, '/home/runner/lab-models/superbolt-labs__NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF__NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf'\n0.00.086.631 I srv    operator(): operator(): cleaning up before exit...\n0.00.086.948 E srv  server_run_i: exiting due to model loading error\n"
+  "count": 2,
+  "error": " failed to load model, '/home/runner/lab-models/superbolt-labs__NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-GGUF__NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16-SB-Q8_0.gguf'\n0.00.114.738 I srv    operator(): operator(): cleaning up before exit...\n0.00.115.075 E srv  server_run_i: exiting due to model loading error\n"
  }
 }

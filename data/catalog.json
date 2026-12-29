@@ -1393,7 +1393,33 @@
    "tps": 19.9,
    "format_ok": true,
    "verified_at": "2026-12-28T19:33:26+00:00"
+  },
+  {
+   "id": "VertexAGI/prism-roleplay-2-mini",
+   "repo": "VertexAGI/prism-roleplay-2-mini",
+   "file": "prism-roleplay-2-mini-Q4_K_M.gguf",
+   "bytes": 2497280160,
+   "sha256": "4c35c9f1fc47cc72687f4a8e1ded092cf95b09a2318ea31d30a3c1fa221bbe7e",
+   "params": 4022468096,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 11.7,
+   "format_ok": true,
+   "verified_at": "2026-12-29T19:22:52+00:00"
+  },
+  {
+   "id": "offbeatport/merry-christmas-carols-0.6b",
+   "repo": "offbeatport/merry-christmas-carols-0.6b",
+   "file": "merry-christmas-carols-0.6b-Q8_0.gguf",
+   "bytes": 639446880,
+   "sha256": "a649504a2f0997aeb7c84d16fc23525347474dd1da06082ef330b9fd77eba8ee",
+   "params": 596049920,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 34.3,
+   "format_ok": true,
+   "verified_at": "2026-12-29T19:24:21+00:00"
   }
  ],
- "updated_at": "2026-12-28T19:34:37+00:00"
+ "updated_at": "2026-12-29T19:24:37+00:00"
 }
