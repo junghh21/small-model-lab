@@ -1419,7 +1419,59 @@
    "tps": 34.3,
    "format_ok": true,
    "verified_at": "2026-12-29T19:24:21+00:00"
+  },
+  {
+   "id": "SimeronAI/Marlin-4B",
+   "repo": "SimeronAI/Marlin-4B",
+   "file": "Marlin-4B-Q4_K_M.gguf",
+   "bytes": 2741249088,
+   "sha256": "0cc87d65eadfa1323765ff362e1e21645d139e5ebb1487c8a382c6667a63faa6",
+   "params": 4205751296,
+   "vlm": false,
+   "load_s": 4.0,
+   "tps": 9.2,
+   "format_ok": true,
+   "verified_at": "2026-12-30T19:23:15+00:00"
+  },
+  {
+   "id": "SimeronAI/Marlin-9B",
+   "repo": "SimeronAI/Marlin-9B",
+   "file": "Marlin-9B-Q4_K_M.gguf",
+   "bytes": 5681018016,
+   "sha256": "9f9ad896515efa20d7188198c3d7e24a937a91c471318f7b69d5d7766b3bd1df",
+   "params": 8953803264,
+   "vlm": false,
+   "load_s": 6.0,
+   "tps": 5.2,
+   "format_ok": true,
+   "verified_at": "2026-12-30T19:25:26+00:00"
+  },
+  {
+   "id": "JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF",
+   "repo": "JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF",
+   "file": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M.gguf",
+   "bytes": 8071295264,
+   "sha256": "ecc4d5b8107fc219e23c494b2d107552137637b6c6002ee713e0ba8af7fa2755",
+   "params": 12149923072,
+   "vlm": false,
+   "load_s": 8.0,
+   "tps": 15.1,
+   "format_ok": true,
+   "verified_at": "2026-12-30T19:27:35+00:00"
+  },
+  {
+   "id": "Qwen/Qwen3-1.7B-GGUF",
+   "repo": "Qwen/Qwen3-1.7B-GGUF",
+   "file": "Qwen3-1.7B-Q8_0.gguf",
+   "bytes": 1834426016,
+   "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+   "params": 1720574976,
+   "vlm": false,
+   "load_s": 2.0,
+   "tps": 17.4,
+   "format_ok": true,
+   "verified_at": "2026-12-30T19:29:26+00:00"
   }
  ],
- "updated_at": "2026-12-29T19:24:37+00:00"
+ "updated_at": "2026-12-30T19:29:58+00:00"
 }
