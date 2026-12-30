@@ -1,0 +1,16 @@
+name: model-pengsonal-deepseek-v4-all-devices-gguf
+run-name: model-pengsonal-deepseek-v4-all-devices-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-pengsonal-deepseek-v4-all-devices-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-pengsonal-deepseek-v4-all-devices-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "pengsonal/DeepSeek-V4-All-Devices-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
