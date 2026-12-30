@@ -1,0 +1,16 @@
+name: model-vertexagi-prism-roleplay-2-mini
+run-name: model-vertexagi-prism-roleplay-2-mini ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-vertexagi-prism-roleplay-2-mini]
+permissions:
+  contents: read
+concurrency:
+  group: lab-vertexagi-prism-roleplay-2-mini-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "VertexAGI/prism-roleplay-2-mini"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
