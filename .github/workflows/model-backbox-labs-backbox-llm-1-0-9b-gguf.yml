@@ -1,0 +1,16 @@
+name: model-backbox-labs-backbox-llm-1-0-9b-gguf
+run-name: model-backbox-labs-backbox-llm-1-0-9b-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-backbox-labs-backbox-llm-1-0-9b-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-backbox-labs-backbox-llm-1-0-9b-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "backbox-labs/BackBox-LLM-1.0-9B-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
