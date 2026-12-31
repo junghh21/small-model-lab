@@ -1471,7 +1471,20 @@
    "tps": 17.4,
    "format_ok": true,
    "verified_at": "2026-12-30T19:29:26+00:00"
+  },
+  {
+   "id": "AtomicChat/LFM3-1.7B-GGUF",
+   "repo": "AtomicChat/LFM3-1.7B-GGUF",
+   "file": "LFM3-1.7B-AD-Q4_K_M.gguf",
+   "bytes": 1132207488,
+   "sha256": "8b0cdd0c294b11092cbb094caae0b792f48cc9b81bc7b382b0490a0e84bda342",
+   "params": 1728801600,
+   "vlm": false,
+   "load_s": 2.1,
+   "tps": 12.6,
+   "format_ok": true,
+   "verified_at": "2026-12-31T19:25:46+00:00"
   }
  ],
- "updated_at": "2026-12-30T19:29:58+00:00"
+ "updated_at": "2026-12-31T19:26:06+00:00"
 }
