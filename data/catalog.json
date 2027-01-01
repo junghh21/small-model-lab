@@ -1484,7 +1484,20 @@
    "tps": 12.6,
    "format_ok": true,
    "verified_at": "2026-12-31T19:25:46+00:00"
+  },
+  {
+   "id": "ecogpt/humanizer-mini-9b-GGUF",
+   "repo": "ecogpt/humanizer-mini-9b-GGUF",
+   "file": "EcoHuman-Mini-9B-Q4_K_M.gguf",
+   "bytes": 5681010624,
+   "sha256": "be51be557823562c27a518435de29cfb60beffc2e5fa0cd511f8ec02fc809327",
+   "params": 8953803264,
+   "vlm": false,
+   "load_s": 6.1,
+   "tps": 4.9,
+   "format_ok": true,
+   "verified_at": "2027-01-01T19:25:54+00:00"
   }
  ],
- "updated_at": "2026-12-31T19:26:06+00:00"
+ "updated_at": "2027-01-01T19:28:12+00:00"
 }
