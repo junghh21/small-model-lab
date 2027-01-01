@@ -1,0 +1,16 @@
+name: model-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf
+run-name: model-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf ${{ github.event.client_payload.kind }}
+on:
+  repository_dispatch:
+    types: [model-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf]
+permissions:
+  contents: read
+concurrency:
+  group: lab-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-${{ github.event.client_payload.kind }}
+jobs:
+  run:
+    uses: ./.github/workflows/run-model.yml
+    with:
+      model: "JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF"
+      kind: ${{ github.event.client_payload.kind }}
+    secrets: inherit
